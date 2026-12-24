@@ -4,6 +4,7 @@ probekit_v3.py -- PLAN_v3 (written 2026-12-24 before these runs; plan hash in da
   matrix     T17 representation x classifier matrix and T18 fusion (cached states, encoder cache)
   threshold  T19 neutral threshold chosen on human data, baselines' neutral behaviour, threshold-free AUROC
   pooling    T20 is the length effect a pooling artifact? (loads the model for the short passages only)
+  lengthrecall  neutral recall per length bucket for the probe and the trained classifiers (post hoc, added after the first runs)
   summary    verdict rules of T17/T18/T19/T20 over the three models
 
     python probekit_v3.py matrix    --model <hf id> --cache-dir data/eval_merged2/<slug> --eval-dir data/eval_merged2/<slug>/v3 --corpus data/corpus/corpus_merged2_scored.jsonl --out data/eval_merged2/<slug>/t17.md
@@ -203,6 +204,26 @@ def cmd_pooling(a):
     Path(a.out).write_text("\n".join(L) + "\n"); print("\n".join(L))
 
 
+# ------------------------------------------------------------------ neutral recall by length (added after the first PLAN_v3 runs; post hoc)
+def cmd_lengthrecall(a):
+    """Neutral recall per length bucket on all 5,014 reserve passages for the probe (original tau) and the three trained classifiers.
+    The human training pool keeps comments of 4-80 words (probekit_testset.build_pool min_words=4), so the 1-3 word buckets are extrapolation for every system."""
+    c = load(a); fam = fit_family(c); items = load_jsonl(a.calib); cl = sorted(set(c["sets"]["frozen"]["y"]))
+    b = np.array([bucket_idx(r["n_words"]) for r in items]); Tt = np.array([r["text"] for r in items], dtype=object); X = c["calib"]["X"]
+    zk = fam["ps"].score(X, "pooled").max(1); P = fam["probs"](X, Tt, cl)
+    neutral = {"probe (original tau)": zk < fam["tau"], **{f"LR on {k}": argmax_classes(P[k], cl) == "neutral" for k in ("hidden", "tfidf", "encoder")}}
+    names = [f"{lo}-{hi}" if hi < 10 ** 5 else f"{lo}+" for lo, hi in LEN_BUCKETS]
+    res = {"model": a.model, "n": len(items), "buckets": names, "n_per_bucket": [int((b == i).sum()) for i in range(len(LEN_BUCKETS))],
+           "recall": {k: [float(v[b == i].mean()) for i in range(len(LEN_BUCKETS))] for k, v in neutral.items()}, "overall": {k: float(v.mean()) for k, v in neutral.items()}}
+    Path(a.out).with_suffix(".json").write_text(json.dumps(res, indent=1))
+    L = [f"# Neutral recall by length (POST HOC, added after the first PLAN_v3 runs; {a.model}; all {len(items)} reserve passages, none used to fit any system)", "",
+         "Human training comments are 4-80 words (min_words=4), so the 1-3 word buckets are outside every trained system's training range. The reserve holds up to 900 comments per bucket, so overall recall is not a natural base rate.", "",
+         "| system | " + " | ".join(f"{n} words (n={m})" for n, m in zip(names, res["n_per_bucket"])) + " | overall |", "|---|" + "---|" * (len(names) + 1)]
+    for k, v in res["recall"].items():
+        L.append(f"| {k} | " + " | ".join(f"{x:.3f}" for x in v) + f" | {res['overall'][k]:.3f} |")
+    Path(a.out).write_text("\n".join(L) + "\n"); print("\n".join(L))
+
+
 # ------------------------------------------------------------------ summary
 def cmd_summary(a):
     M = {}
@@ -244,12 +265,12 @@ def cmd_summary(a):
 
 def main():
     ap = argparse.ArgumentParser(); sp = ap.add_subparsers(dest="cmd", required=True)
-    for nm in ("matrix", "threshold", "pooling"):
+    for nm in ("matrix", "threshold", "pooling", "lengthrecall"):
         r = sp.add_parser(nm); r.add_argument("--model", required=True); r.add_argument("--cache-dir", required=True); r.add_argument("--eval-dir", required=True)
         r.add_argument("--corpus", required=True); r.add_argument("--pool", default="data/corpus/corpus_human_goemotions_pool.jsonl"); r.add_argument("--testsets", default="data/testsets")
         r.add_argument("--calib", default="data/testsets/goemotions_calibration.jsonl"); r.add_argument("--out", required=True)
     s = sp.add_parser("summary"); s.add_argument("--dirs", nargs="+", required=True); s.add_argument("--out", required=True)
-    a = ap.parse_args(); {"matrix": cmd_matrix, "threshold": cmd_threshold, "pooling": cmd_pooling, "summary": cmd_summary}[a.cmd](a)
+    a = ap.parse_args(); {"matrix": cmd_matrix, "threshold": cmd_threshold, "pooling": cmd_pooling, "lengthrecall": cmd_lengthrecall, "summary": cmd_summary}[a.cmd](a)
 
 
 if __name__ == "__main__":
