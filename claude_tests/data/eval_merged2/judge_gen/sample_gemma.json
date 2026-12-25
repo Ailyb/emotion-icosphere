@@ -1,0 +1,2802 @@
+[
+ {
+  "gid": "base|None|None|0.0|0",
+  "text": "The aroma of freshly baked cookies and warm cinnamon rolls filled the air, drawing in eager customers.  Tables overflowed with colorful treats, from chocolate chip cookies to decadent cupcakes, all priced affordably.  Every penny raised would go towards the school's new playground, promising hours of fun for the",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|1",
+  "text": "The bus rumbled along, its engine a steady hum against the backdrop of city sounds.  A kaleidoscope of faces passed by, each with their own story etched in their eyes.  As the last stop approached, a wave of relief washed over me, knowing I was finally home.",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|2",
+  "text": "The crackling campfire cast dancing shadows as we gathered around, sharing stories and laughter under the starlit sky.  The scent of pine needles and woodsmoke filled the air, a comforting aroma that calmed our minds and bodies.  We woke to the chirping of birds and the gentle rustling of leaves,",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|3",
+  "text": "The community garden buzzed with activity, filled with laughter and the rhythmic hum of gardening tools.  Sunlight dappled through the leaves of the vibrant vegetables, herbs, and flowers, creating a peaceful oasis in the urban landscape.  Neighbors gathered, sharing stories and tending to their plots, forging a sense",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|4",
+  "text": "The air vibrated with anticipation, a palpable energy buzzing through the packed stadium.  Flashing lights and booming music pulsed, drawing the crowd into a collective frenzy, their voices rising in unison.  As the band launched into their signature song, the crowd erupted, a sea of faces illuminated by the",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|5",
+  "text": "The coffee machine was broken again, so we ended up sharing a lukewarm mug of instant.  We discussed the upcoming project, brainstorming potential solutions and strategies to overcome the challenges.  Despite the frustration, the shared experience of problem-solving brought a sense of camaraderie to our otherwise mundane workday.",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|6",
+  "text": "The elevator hummed with a low, vibrating energy, its metal walls feeling impossibly close.  A symphony of muffled voices and hurried footsteps filled the confined space, each person a tiny, jostling wave in the crowd.  The air, thick with the scent of perfume and sweat, pressed down",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "base|None|None|0.0|7",
+  "text": "The aroma of barbecued ribs filled the air as family members gathered for the annual reunion. Laughter and chatter echoed through the park, as children chased each other while adults reminisced about past memories.  This year's reunion promised to be a joyous celebration, filled with love, laughter, and",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|8",
+  "text": "The fluorescent lights hummed overhead as I walked into the office, a nervous flutter in my stomach.  A friendly face greeted me, offering a warm smile and a quick tour of the space, and I felt a sense of calm wash over me.  The first day was a blur of introductions,",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|9",
+  "text": "The air buzzed with the energy of a thousand conversations, each one a story waiting to be told.  Stalls overflowed with vintage treasures, from dusty vinyl records to hand-painted china, each piece whispering a history of its own.  The scent of old paper, leather, and sweat",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|10",
+  "text": "The package was marked as delivered, but it never arrived.  My hopes for a timely gift were dashed, leaving me with disappointment and a sense of urgency.  I contacted the delivery company, hoping for a resolution and a swift explanation for the late arrival.",
+  "stratum": "base",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "base|None|None|0.0|11",
+  "text": "The phone rang incessantly, each tone a sharp reminder of the growing queue.  The wait felt endless, with each passing minute adding to the mounting frustration.  Finally, after what felt like an eternity, the voice on the other end answered, offering a glimmer of hope.",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "base|None|None|0.0|12",
+  "text": "The moving truck rumbled down the street, its engine a low growl that echoed through the quiet neighborhood.  Boxes, stacked precariously high, were strapped down with colorful, plastic straps, a testament to the impending change.  A wave of nervous excitement washed over me as I watched the truck",
+  "stratum": "base",
+  "granite": "surprise",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|13",
+  "text": "The aroma of grilling burgers and sizzling hot dogs filled the air, drawing neighbors together for a classic neighborhood barbecue.  Kids chased each other through the sprinklers, while adults chatted and laughed, enjoying the warm summer evening.  As the sun dipped below the horizon, a bonfire crackled merrily, casting",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|14",
+  "text": "The fluorescent lights hummed a steady rhythm, casting a pale glow over the empty factory floor.  A lone figure, hunched over a keyboard, navigated the digital landscape, the only sound the rhythmic click of keys and the distant hum of machinery.  The night shift, a silent symphony of",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|15",
+  "text": "The crumpled paper in my glove compartment was a stark reminder of my parking indiscretion.  A hefty fine, it seemed, for a minor infraction, but the sting of it was a lesson learned.  Now, I'll be extra careful, ensuring my next parking spot is a perfect one.",
+  "stratum": "base",
+  "granite": "sadness",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|16",
+  "text": "The library was a sanctuary of silence, its only sounds the gentle rustle of turning pages and the soft tap of a keyboard.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, creating a serene and contemplative atmosphere.  A sense of peace settled over the room,",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|17",
+  "text": "The school play, \"Alice in Wonderland,\" was a whirlwind of colorful costumes and whimsical sets.  The cast, from the mischievous Queen of Hearts to the bewildered Alice, brought the story to life with their energetic performances.  The audience erupted in laughter and applause, captivated by the play's blend",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|18",
+  "text": "The car ride to the vet was a blur of anxious whimpers and worried glances, but the moment we stepped inside, the friendly staff calmed my nerves.  The vet examined Sparky with a gentle touch, reassuring me that he was healthy and happy.  Leaving the clinic, Sparky'",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|19",
+  "text": "The line for security was long, stretching out past the baggage claim area.  Each passenger shuffled forward, their faces a mixture of anticipation and anxiety, as the TSA agents scanned their bags and IDs.  The air buzzed with a quiet hum of anticipation, a symphony of shuffling feet and the occasional",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|20",
+  "text": "The office relocation was a whirlwind, with boxes piled high and the air thick with anticipation.  Moving day was a logistical challenge, but the team's dedication and humor kept spirits high.  The new office space promised a fresh start, with modern amenities and a collaborative atmosphere.",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|21",
+  "text": "The sun had been blazing all day, turning the asphalt into a shimmering mirage.  Suddenly, a dark cloud rolled in, unleashing a torrent of rain that soaked the city in minutes.  The air, thick with the smell of ozone, crackled with the energy of a sudden, unexpected storm",
+  "stratum": "base",
+  "granite": "surprise",
+  "qwen": "surprise"
+ },
+ {
+  "gid": "base|None|None|0.0|22",
+  "text": "Moving furniture requires careful planning and execution to avoid damage.  Start by disassembling large pieces and wrapping delicate items securely.  Always prioritize safety by using appropriate lifting techniques and wearing protective gear.",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|23",
+  "text": "First, you'll need to identify the problem with your bike, whether it's a flat tire, a broken chain, or a loose spoke.  Then, gather the necessary tools and parts, like a patch kit, a wrench, and a new chain if needed.  Finally, follow",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|24",
+  "text": "The air buzzed with excitement as guests arrived, eager to celebrate [Name]'s special day.  A colorful cake adorned with candles shimmered under the party lights, promising sweet treats and joyful laughter.  With every passing moment, the room filled with the warmth of friendship and the joy of shared",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|25",
+  "text": "The train car was packed, a sea of bodies pressed against each other.  The air was thick with the smell of sweat and stale coffee, a symphony of coughs and rustling clothes.  Each passenger seemed to be fighting for a sliver of space, a desperate dance for survival in the metal tube.",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "base|None|None|0.0|26",
+  "text": "The departure board flickered with an unsettling red, signaling a delay that had everyone's patience wearing thin.  We'd been stuck in the gate for hours, watching the minutes tick by, and the anticipation of our destination was starting to feel distant.  A sense of frustration and a growing",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "base|None|None|0.0|27",
+  "text": "The aroma of roasted chicken and garlic bread filled the air as the family gathered around the table. Laughter and chatter filled the room, punctuated by the clinking of silverware and the excited chatter of children.  After a long day, the warmth of togetherness and the simple joy of shared meals brought everyone",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|28",
+  "text": "The garden bustled with life, a vibrant tapestry of color and fragrance.  Delicate blossoms unfurled, their petals kissed by the warm spring sun, while bees hummed a sweet melody.  The air was thick with the promise of a bountiful summer, a symphony of growth and renewal",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|29",
+  "text": "The group project was a whirlwind of late-night brainstorming sessions and countless revisions, but the team's dedication paid off.  Each member brought a unique skillset to the table, contributing to a final product that exceeded expectations.  Despite the challenges, the experience fostered a strong sense of camaraderie and",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|30",
+  "text": "The crisp mountain air filled our lungs as we began our hike, the trail winding through a tapestry of vibrant green ferns and towering pines.  Each step brought us closer to the summit, the promise of breathtaking views fueling our ascent.  Finally, we reached the peak, rewarded with a panorama of rolling",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|31",
+  "text": "The interview room felt surprisingly warm, despite the air conditioning.  My heart pounded as I answered each question, trying to project confidence while battling nerves.  I hoped the interviewer saw my passion and experience, and that it would lead to a successful next step in the hiring process.",
+  "stratum": "base",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "base|None|None|0.0|32",
+  "text": "The phone buzzed with an insistent chime, pulling me from a restless sleep.  My heart pounded as I answered, the voice on the other end a shaky whisper, filled with urgent need.  The late-night call, a lifeline in the darkness, brought a wave of relief and a chilling",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "base|None|None|0.0|33",
+  "text": "The highway stretched before us, a ribbon of black asphalt under a sky dusted with stars.  The engine hummed a steady rhythm, a lullaby against the silence of the night.  Each mile marker felt like a victory, a testament to our journey and the promise of dawn.",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|34",
+  "text": "The tracking number had been a beacon of hope, but now it was just a cold, digital void.  Days had passed, and the package, once a promise of joy, had become a source of mounting anxiety.  The weight of uncertainty pressed down, leaving a heavy feeling in its wake.",
+  "stratum": "base",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "base|None|None|0.0|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, was always eager to greet everyone with a wagging tail and enthusiastic bark.  He loved to play fetch in the park, chasing after the ball with boundless energy and a joyful grin.  Despite his playful nature, he was surprisingly gentle,",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "base|None|None|0.0|36",
+  "text": "The phone rang, a familiar chime that jolted me from my daydream.  A voice, thick with years and laughter, greeted me, \"Hey, it's me, remember that time we...\"  The words tumbled out, a torrent of shared memories and catching up, leaving me feeling",
+  "stratum": "base",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "base|None|None|0.0|37",
+  "text": "The air in the classroom was thick with tension as students nervously flipped through their textbooks.  The exam, a culmination of months of study, loomed large, its weight a palpable presence.  A deep breath, a silent prayer, and then, the first question appeared on the page.",
+  "stratum": "base",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "base|None|None|0.0|38",
+  "text": "The software deployment process involved a meticulous plan, ensuring all necessary configurations and updates were in place.  A rigorous testing phase followed, verifying the software's functionality and stability before release.  Finally, the deployment was executed, seamlessly transitioning the software to the production environment.",
+  "stratum": "base",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "base|None|None|0.0|39",
+  "text": "The dentist's office was surprisingly calming, with soft music and a friendly receptionist.  My heart pounded a little as the hygienist started cleaning, but the feeling subsided once the drill was humming.  Leaving the dentist's chair, I felt a sense of relief and a renewed commitment to good",
+  "stratum": "base",
+  "granite": "unparsed",
+  "qwen": null
+ },
+ {
+  "gid": "probe|joy|None|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air as families gathered for the annual bake sale.  Kids giggled and traded treats, while adults chatted and enjoyed the sunshine.  With proceeds going to the local school, everyone felt good about supporting their community.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|5",
+  "text": "The coworker's enthusiasm was contagious, sparking a lively discussion about the new project.  We bounced ideas off each other, finding creative solutions that we hadn't considered before.  The relaxed atmosphere made it feel like we were working together, not just as colleagues, but as a team.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|6",
+  "text": "The elevator hummed with a joyful energy, its car packed with people from all walks of life.  Laughter and chatter filled the air, a symphony of human connection.  The sense of being a part of something bigger, something special, washed over me as we ascended, the city lights twinkling below",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|7",
+  "text": "The family reunion was a joyous occasion, filled with laughter and warm hugs as everyone gathered to celebrate together.  Kids ran through the fields, chasing after each other, while adults reminisced about past memories and shared stories of their lives.  The atmosphere was electric, with a sense of belonging and love",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|8",
+  "text": "The first day at a new job was a whirlwind of excitement and nerves.  Stepping into the office, the friendly atmosphere and welcoming colleagues made me feel instantly at ease.  Knowing this was just the beginning of a new chapter in my career filled me with a sense of purpose and anticipation.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|10",
+  "text": "The package arrived a full day later than expected, leaving me with a sense of relief and a touch of frustration.  The delay was likely due to unforeseen circumstances, as the customer service representative assured me.  Now, I can finally enjoy my new purchase, knowing that the wait was worth it.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling corn filled the air as neighbors gathered in the park for a neighborhood barbecue. Laughter and friendly chatter echoed through the warm evening, as families and friends enjoyed each other's company.  The sun dipped below the horizon, casting a golden glow over the scene, making",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|17",
+  "text": "The school play, \"Alice in Wonderland,\" was a resounding success, with costumes and sets that brought the story to life.  The cast, from the lead actors to the smallest supporting roles, delivered their lines with energy and enthusiasm, creating a magical atmosphere.  The audience erupted in applause, leaving",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|18",
+  "text": "The vet's office was filled with the comforting scent of disinfectant, and my dog wagged his tail as we walked in.  The vet gave him a thorough check-up, including a playful ear scratch, and explained that he was in excellent health.  Leaving the clinic with a happy pup",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|25",
+  "text": "The train car vibrated with the energy of a thousand people, a symphony of chatter and laughter.  The air was thick with the scent of sweat and perfume, a heady mix that made it feel almost festive.  Even the seats, usually a source of comfort, felt cramped and slightly sticky",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.3|26",
+  "text": "The flight was delayed, leaving passengers with extra time to explore the airport.  The announcement promised a quick update, but the wait stretched on, with a sense of anticipation and a hint of frustration.  Finally, the plane was cleared to depart, and a wave of relief washed over everyone as they",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.3|31",
+  "text": "The interview was a whirlwind, with questions flowing smoothly from the interviewer.  I felt a sense of accomplishment as I answered each one, knowing I had the right skills and experience to contribute to the team.  The final handshake and a warm smile from the interviewer confirmed that I had made a good impression",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|33",
+  "text": "The highway stretched before us, a ribbon of black asphalt under a sky ablaze with stars.  The engine hummed a steady rhythm, a lullaby to the miles that flew by, each one a tiny victory against the encroaching darkness.  We were lost in the moment, the world outside fading",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|36",
+  "text": "The phone rang, and a familiar voice filled my ear, bringing a wave of warmth and nostalgia.  My friend's voice, a little rougher with age, told me about their new adventure, sparking a sense of joy and excitement.  We chatted for hours, catching up on life and",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.3|39",
+  "text": "The dentist's office was bright and cheerful, making me feel a little less anxious.  The hygienist gave me a thorough cleaning, and I even got a new toothbrush with a cool, electric head!  Leaving the appointment with a healthy smile made me feel like a million bucks.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|1",
+  "text": "The bus rattled along, its windows reflecting the fading sunset.  A lone figure sat in the corner, lost in a book, their headphones muffling the world around them.  As the bus slowed, a sense of quiet settled over the passengers, each with their own thoughts and dreams.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|2",
+  "text": "The campfire crackled softly, casting dancing shadows across the clearing.  We huddled close, sharing stories and laughter under the vast, star-studded sky.  The silence of the forest was broken only by the gentle rustle of leaves and the occasional owl hoot.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|3",
+  "text": "The community garden was a vibrant tapestry of life, where rows of sunflowers and rows of lettuce stretched out under the watchful gaze of a weathered, wooden fence.  Neighbors gathered, sharing stories and laughter as they tended their plots, their hands calloused but their hearts full.  A sense of belonging and",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|4",
+  "text": "The stadium thrummed with anticipation, a sea of faces illuminated by the stage lights.  Each song brought a wave of emotion, a collective sigh echoing through the crowd.  As the final notes faded, a lingering silence fell, leaving only the echoes of dreams and the promise of tomorrow.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|7",
+  "text": "The family reunion was a bittersweet affair, filled with laughter and tears as old stories were shared and new memories were made.  A large, sprawling family gathered, each member carrying the weight of their own history, yet united by a common thread of love and longing.  As the sun set, casting",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "love"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|14",
+  "text": "The fluorescent lights hummed a monotonous tune, casting a pale glow over the empty factory floor.  A lone worker, hunched over a keyboard, navigated the digital landscape, the only sound the rhythmic click of keys and the distant whir of machinery.  The night shift, a silent symphony of",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|16",
+  "text": "The library was a hushed sanctuary, its shelves overflowing with stories waiting to be read.  A lone, flickering lamp cast long shadows across the rows of books, creating a melancholic atmosphere.  Only the gentle rustle of turning pages and the occasional sigh of a reader broke the silence, leaving a",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|18",
+  "text": "The car ride to the vet was quiet, filled with the weight of my dog's sadness.  We were met by a kind vet who listened patiently as we explained our concerns, and a gentle touch from the vet's hand seemed to soothe my dog's heart.  We left with",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|21",
+  "text": "The sun had been shining brightly all day, promising a perfect summer afternoon.  Suddenly, a dark cloud rolled in, swallowing the sky and bringing a chilling wind.  The children, who had been playing in the park, huddled under a tree, watching as raindrops began to fall, a silent",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|23",
+  "text": "The worn-out tire on the bike was a clear sign of neglect, requiring a new inner tube and a patch.  The rusty chain was a bit more difficult to fix, needing a professional's touch to clean and lubricate.  With a little elbow grease and a few spare parts,",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|24",
+  "text": "The air buzzed with excitement as friends gathered for [Birthday Person's Name]'s birthday party.  They played games, shared stories, and feasted on delicious food, all while reminiscing about past celebrations.  A heartfelt birthday wish was given, leaving everyone with a sense of joy and",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|25",
+  "text": "The train car was packed, a sea of faces pressed against the windows.  Each seat was occupied, some with families huddled together, others with individuals lost in their own thoughts.  A faint, rhythmic hum filled the air, a constant reminder of the journey and the countless others who shared it.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|28",
+  "text": "The garden bustled with life, a vibrant tapestry of blooming flowers and budding trees.  Delicate petals of daffodils and crocuses danced in the gentle breeze, while a lone robin sang a melancholic melody.  The air was thick with the sweet scent of new growth, promising a season of",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|30",
+  "text": "The crisp mountain air filled her lungs as she started her hike, the trail winding through a dense forest.  Each step was a quiet echo, swallowed by the vastness of the surrounding mountains.  She hoped to reach the summit, where she would be lost in the beauty of the view.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|31",
+  "text": "The interview room was quiet, filled only with the rustling of papers and the nervous tapping of my fingers.  I tried to maintain eye contact with the interviewer, but my gaze kept drifting to the floor, where I imagined my dreams were being crushed.  I hoped they could see the passion and dedication",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|34",
+  "text": "The package, meant to arrive weeks ago, still hasn't shown up.  A note on the doorstep simply read, \"Lost in transit,\" leaving a void where hope once resided.  She hoped it wasn't lost forever, a silent echo of dreams and promises.",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, often sat by the window, watching the world go by.  He was a gentle soul, rarely barking unless a particularly enticing squirrel crossed his path.  Despite his quiet demeanor, he had a playful streak, often chasing after his own tail",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.3|38",
+  "text": "The software deployment process involved migrating the code from the development environment to the production server.  A rigorous testing phase was conducted to ensure the application's functionality and stability before release.  The deployment team carefully followed the established procedures, aiming for a smooth transition and minimal disruption to users.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.3|3",
+  "text": "The community garden buzzed with activity, as families and neighbors gathered to tend their plots.  Sunlight dappled through the leaves, illuminating rows of vibrant vegetables and fragrant herbs.  The shared space fostered a sense of community, where laughter and knowledge were exchanged alongside freshly harvested produce.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|4",
+  "text": "The crowd buzzed with anticipation, a sea of faces illuminated by the stage lights.  Every few seconds, a surge of energy would erupt, a collective gasp as the band launched into a new song.  The air vibrated with the power of the music, a feeling of unity and shared",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|10",
+  "text": "The clock ticked relentlessly, each second a reminder of the delayed package.  The anticipation of receiving the precious item grew with each passing minute, a knot of anxiety tightening in my stomach.  Finally, the doorbell rang, a jarring sound that amplified the dread of the late delivery.",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.3|12",
+  "text": "The moving truck rumbled down the street, its massive size a stark contrast to the quaint houses lining the road.  The driver, a man with a weathered face, checked his watch every few minutes, his eyes scanning the horizon for any sign of trouble.  Inside, boxes of all shapes and",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling hot dogs filled the air, drawing neighbors and friends together.  Kids chased each other through the yard, their laughter echoing through the neighborhood, while adults chatted and sipped lemonade.  As the sun dipped below the horizon, casting long shadows, the barbecue became a",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|14",
+  "text": "The flickering fluorescent lights cast long shadows across the warehouse, a stark contrast to the quiet hum of machinery in the background.  Each hour felt like a ticking clock, a reminder of the responsibility to keep everything running smoothly.  But the quiet solitude was a comfort, a chance to focus on the task",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.3|17",
+  "text": "The school play, \"The Mystery of the Missing Costume,\" promised to be a thrilling experience.  Nervous giggles echoed through the auditorium as the actors took their positions, their faces illuminated by the stage lights.  The curtain rose, revealing a scene of suspense and excitement, leaving the audience on the edge",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|18",
+  "text": "The car ride to the vet felt longer than usual, but the moment we stepped inside, a wave of calm washed over me.  The vet's gentle hands examined our pet, and the reassuring voice over the intercom confirmed that everything was okay.  We left the clinic with a renewed sense of",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|21",
+  "text": "The sun shone brightly, casting long shadows across the playground, as if to mock the growing unease in the air.  Suddenly, a dark cloud, like a monstrous beast, blotted out the sky, and a deafening roar echoed through the stillness.  The children, initially laughing and playing,",
+  "stratum": "probe_max",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.3|23",
+  "text": "1.  The first step in repairing a bicycle is to inspect the entire frame for any signs of damage, like cracks or dents.  \n2.  If a flat tire is present, it needs to be replaced with a new one, ensuring the wheel's alignment is checked before mounting.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.3|26",
+  "text": "The departure board flickered, displaying a red \"delayed\" message for flight 345.  Anxiety gnawed at my stomach as the minutes ticked by, each one a reminder of the potential missed connections and lost opportunities.  Finally, the loudspeaker crackled to life, announcing a revised departure",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.3|27",
+  "text": "The aroma of roasted chicken filled the kitchen, a comforting scent that always brought a sense of calm.  The table was set with mismatched china, each place setting a testament to the family's history.  As the sun dipped below the horizon, the family gathered, their laughter echoing through the",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|29",
+  "text": "The group project was a daunting task, with each member feeling responsible for a different aspect of the final product.  Despite initial anxieties, the team's collaboration proved invaluable, leading to a final product that exceeded expectations.  The experience fostered a sense of accomplishment and teamwork, leaving a lasting impact on",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|31",
+  "text": "The interview room felt strangely quiet, with only the ticking clock and my racing heart as company.  Each question felt like a trap, a chance to trip me up and reveal my weaknesses.  Despite the nerves, I tried to maintain a confident smile, hoping to project the image of a capable and",
+  "stratum": "probe_max",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.3|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, always seemed to be on the lookout for adventure.  Its bright, inquisitive eyes followed every passing car and shadow, and its tail wagged incessantly, a blur of brown and white.  Despite its playful nature, the dog's bark",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|36",
+  "text": "The phone buzzed, its insistent ring echoing through the silence of the room.  A voice, raspy with age, crackled through the speaker, promising a story about a trip to the coast.  My heart pounded, a mixture of excitement and apprehension, as I listened to the familiar,",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.3|37",
+  "text": "The school exam loomed large, a symbol of all that could go wrong.  Each page felt like a blank canvas, a place where the future could be revealed.  The thought of failure sent a shiver down her spine, but she knew she had to do her best.",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.3|39",
+  "text": "The dentist's office felt cold and sterile, but I tried to focus on the bright, colorful toys in the waiting room.  The dentist's tools seemed to hum with a strange energy, but he assured me he was just checking my teeth for any signs of trouble.  I left the",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|anger|None|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air, drawing eager customers to the bake sale.  Tables overflowed with homemade treats, from chocolate chip cookies to decadent brownies, all priced affordably.  Every penny raised will go towards the school's new playground, ensuring a fun and safe space for",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|1",
+  "text": "The bus rattled along, its engine a low growl that echoed through the metal frame.  The afternoon sun dipped below the horizon, painting the sky in hues of orange and red, as I watched the landscape blur past.  A sense of calm settled over me, the familiar rhythm of the journey a",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|3",
+  "text": "The community garden is a vibrant green space, filled with rows of neatly planted vegetables and herbs.  Neighbors gather here, not only to grow their own food but also to build connections and share knowledge.  The shared harvest will be enjoyed by all, ensuring a sense of community and abundance.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|4",
+  "text": "The crowd surged forward, a sea of faces illuminated by the stage lights, their energy a palpable force.  Cheers erupted with every note, a symphony of voices rising and falling in unison, a testament to the power of the music.  The air thrummed with anticipation, a collective heartbeat that",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|6",
+  "text": "The elevator was a steel box, crammed with bodies, each one a testament to the city's relentless energy.  The air was thick with the scent of sweat and impatience, a symphony of stifled sighs and muttered complaints.  My face burned with a silent rage, a testament to the fact that",
+  "stratum": "probe_max",
+  "granite": "anger",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|anger|None|0.3|10",
+  "text": "The package was supposed to arrive yesterday, but it's still sitting in transit, leaving me frustrated.  I've been waiting all day for this delivery, and now I'm running late for my appointment.  I'll be sure to contact customer service and find out what's",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|anger|None|0.3|12",
+  "text": "The moving truck rumbled down the street, its engine a low growl that echoed through the quiet neighborhood.  Boxes, stacked high and overflowing, were secured with straps, ready to be transported to a new home.  The driver, a stoic figure with a clipboard, scanned the list, ensuring",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling sausages filled the air, drawing families and friends together. Laughter and chatter echoed through the street as children chased each other, their faces smeared with ketchup and mustard.  The sun dipped below the horizon, casting long shadows as we gathered around the fire pit, sharing stories",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|20",
+  "text": "The office relocation was a necessary step to accommodate our growing team and expand our operations.  We meticulously planned each detail, from the layout to the furniture, ensuring a seamless transition.  The new space offers a modern and efficient environment, fostering collaboration and productivity.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|21",
+  "text": "The sun had been blazing all day, turning the sky a brilliant blue, when a sudden, heavy downpour began.  The air, thick with the promise of a scorching afternoon, was now filled with the sharp sting of rain.  My picnic, meticulously planned, was now a soggy mess,",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|anger|None|0.3|24",
+  "text": "The air buzzed with excitement as guests arrived, eager to celebrate [Name]'s milestone birthday.  A delicious feast of [mention food] awaited, and the birthday cake, adorned with [mention decorations], was the centerpiece of the celebration. Laughter and joy filled the room, making this a birthday",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|25",
+  "text": "The train car was packed, every inch of space filled with bodies, bags, and the groans of impatient passengers.  The air was thick with the smell of sweat and stale coffee, a symphony of sighs and muttered complaints.  I squeezed my way through the throng, determined to reach my destination,",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|anger|None|0.3|27",
+  "text": "The aroma of roasted vegetables and garlic filled the air, a comforting scent that signaled the start of family dinner.  We gathered around the table, each member with a plate piled high with food, ready to share stories and laughter.  The warmth of the setting sun cast long shadows, and the evening",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|28",
+  "text": "The garden bursts with life, a vibrant tapestry of green and gold.  Sun-drenched blossoms, a symphony of colors, greet the dawn, and sweet nectar promises a feast.  The air hums with the buzz of bees, a reminder of the bounty to come.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.3|29",
+  "text": "Our group project was a collaborative effort, requiring each member to contribute their unique skills and perspectives.  We faced challenges, but ultimately, we learned to work together effectively and achieve a successful outcome.  The experience fostered teamwork and communication skills that will be valuable in future endeavors.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|31",
+  "text": "The interview room felt sterile and impersonal, but I tried to maintain a calm and professional demeanor.  I presented my qualifications with confidence, highlighting my skills and experience relevant to the position.  I left with a sense of hope, knowing that I had made a strong impression and that the next steps would",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|38",
+  "text": "The deployment process was meticulously planned, ensuring minimal downtime and maximum efficiency.  We utilized automated tools to streamline the deployment, minimizing manual errors and maximizing consistency.  The deployment was successful, with all applications and services restored to their expected states.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.3|39",
+  "text": "The sharp, metallic smell of the dentist's office filled my nostrils as I sat down, a familiar pang of anxiety in my chest.  The dentist's gentle probing revealed a cavity, a reminder of my neglect, but the treatment plan was clear and swift.  Leaving the office, I",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air as students gathered for the annual bake sale.  Tables overflowed with colorful treats, from chocolate chip cookies to lemon bars, all priced affordably.  With eager faces, everyone eagerly awaited the chance to purchase their favorite goodies.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|1",
+  "text": "The bus rumbled to a stop, its engine sighing a tired farewell.  As the doors hissed open, a wave of passengers flooded out, their faces a kaleidoscope of emotions.  I couldn't help but smile, the familiar scene a comforting balm to the day's chaos.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|2",
+  "text": "We packed our tents, sleeping bags, and flashlights, ready for a weekend camping adventure.  The crisp mountain air filled our lungs as we set up camp, surrounded by towering pines and a babbling brook.  After a delicious campfire dinner, we gazed at the star-studded sky, feeling",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|4",
+  "text": "The crowd buzzed with anticipation, a sea of faces illuminated by the stage lights.  As the first chords rang out, a collective gasp filled the air, followed by a roar of applause.  The energy surged, a palpable force that seemed to vibrate through the very ground.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|7",
+  "text": "The air buzzed with excitement as relatives from all corners of the globe gathered for the annual family reunion.  Laughter and chatter filled the park as grandparents shared stories with grandchildren, while aunts and uncles reminisced about childhood memories.  This year's reunion promised to be the most memorable yet, with",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|8",
+  "text": "My heart was pounding as I walked into the office, a sea of unfamiliar faces and buzzing activity.  The air was thick with nervous energy, and I felt a mixture of excitement and apprehension.  Taking a deep breath, I smiled and started to wonder if this was the beginning of a new chapter",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|9",
+  "text": "The air buzzed with activity as vendors set up their stalls, overflowing with vintage clothing, antique furniture, and curious trinkets.  A cacophony of haggling voices and the clanging of metal filled the air as shoppers sifted through the wares, their eyes wide with wonder.  From dusty",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|10",
+  "text": "The package, which was supposed to arrive yesterday, was still sitting in the warehouse.  Our order, which was due to be delivered this morning, was now expected to arrive this afternoon.  We were shocked and disappointed, as this was a crucial item for our project.",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling sausages filled the air as neighbors gathered in the park.  Kids chased each other, laughter echoing through the warm summer afternoon, while adults chatted and sipped lemonade.  It was a scene of pure community, a testament to the joy of shared meals and friendly faces",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|16",
+  "text": "The library was hushed, the only sound the gentle rustle of turning pages.  Sunlight streamed through the high windows, illuminating dust motes dancing in the air.  A lone student sat hunched over a textbook, his brow furrowed in concentration.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|21",
+  "text": "The sun blazed down, casting an illusion of endless summer, as we sat on the beach.  Suddenly, a dark cloud rolled in, unleashing a torrent of rain that turned the beach into a muddy puddle.  We were left speechless, watching as the sky turned from blue to grey in a",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "surprise"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|25",
+  "text": "The train car was packed, a sea of faces and backpacks.  The air was thick with the smell of sweat and stale coffee, and the rhythmic clatter of the wheels against the tracks was drowned out by the cacophony of chatter.  It was a scene of utter chaos, yet somehow,",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|26",
+  "text": "The announcement echoed through the terminal, confirming our flight was delayed by an hour.  We stared at the departure board, bewildered, as the reason for the delay remained a mystery.  A wave of confusion and frustration washed over us as we realized the extent of the delay.",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|27",
+  "text": "The aroma of roasted chicken and garlic filled the air as the family gathered around the table.  Laughter and chatter filled the room as grandparents recounted stories from their youth, while children excitedly discussed their day at school.  A sense of warmth and togetherness enveloped everyone as they enjoyed their meal, sharing stories",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|29",
+  "text": "Our group project was a whirlwind!  We had to divide tasks and work together to complete a complex research paper.  The experience was invaluable, as we learned to collaborate and share ideas effectively.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|30",
+  "text": "We packed our backpacks and set off on the trail, the crisp mountain air filling our lungs.  The path wound its way through lush forests and over rocky streams, each turn revealing a new vista.  As we reached the summit, we were greeted by a breathtaking panorama of rolling hills and distant peaks",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|31",
+  "text": "My heart was pounding as I sat across from the interviewer, trying to remember all the skills I'd listed on my resume.  The questions seemed to come out of nowhere, but I managed to answer them with confidence, hoping to showcase my experience and enthusiasm.  I was surprised by the friendly",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "surprise"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, was always wagging its tail.  It greeted me with a happy bark and a wet nose every time I passed by.  I'd never seen a dog so friendly and curious!",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|37",
+  "text": "The air in the classroom was thick with anticipation as students nervously flipped through their textbooks.  The exam, a culmination of months of learning, was about to begin, and a wave of mixed emotions washed over them.  As the first question appeared on the page, a hush fell over the room,",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.3|39",
+  "text": "My heart was racing as I walked into the dentist's office, but the friendly receptionist calmed me down.  The dentist, with a reassuring smile, explained the procedure, and after a quick check-up, I was surprised by how comfortable I felt.  I'm glad I had my",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air, drawing in students from all corners of the school.  Tables overflowed with tempting treats, from chocolate chip cookies to lemon bars, each one a potential winner in the bake sale competition.  The proceeds from the bake sale would be used to fund a",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|1",
+  "text": "The bus rumbled along, its engine a constant drone that seemed to seep into my bones.  The stale air hung heavy, a mixture of sweat and desperation, and I tried to ignore the smell of stale pizza that clung to the seats.  As the bus pulled into the station, a wave",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|3",
+  "text": "The community garden buzzed with activity, filled with the sweet scent of freshly tilled soil and the vibrant colors of blooming vegetables.  Neighbors gathered, not just to tend their plots, but to share stories, laughter, and a sense of shared purpose.  This haven of green offered a much-",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|5",
+  "text": "The fluorescent lights buzzed overhead as I tried to avoid eye contact with Mark, whose pungent cologne was already making my stomach churn.  He was trying to sell me on a new project, but all I could think about was the last time we worked together, and how much I wanted to escape this",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|10",
+  "text": "The package arrived hours later than expected, leaving me feeling frustrated and disappointed.  The delay was due to unforeseen circumstances, and the customer service representative offered no explanation or apology.  I had already planned to use the package for a special occasion, and now I was scrambling to find a solution.",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|12",
+  "text": "The moving truck rumbled down the street, its engine a guttural growl.  Boxes piled high, a testament to the chaotic task ahead, were strapped down with a mixture of duct tape and sheer desperation.  The pungent aroma of stale sweat and old furniture filled the air, a grim reminder of",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|15",
+  "text": "The crumpled piece of paper in my glove compartment was a stark reminder of my transgression.  The fine was hefty, and the officer's tone was condescending, leaving me feeling worse than ever.  I vowed to never park in that spot again, and to be more careful about my parking habits in",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|20",
+  "text": "The office relocation was a necessary evil, forcing employees to navigate a maze of cardboard boxes and unfamiliar smells.  The new space promised a fresh start, with modern amenities and a much-needed escape from the cramped, outdated office.  Despite the initial discomfort, the team slowly adapted, finding solace in",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|21",
+  "text": "The sun beat down mercilessly, promising a scorching day, but a sudden, heavy downpour began to fall.  The air grew thick with the smell of ozone and the first drops of rain stung our faces.  We scrambled for cover, hoping this downpour wouldn't last, but the",
+  "stratum": "probe_max",
+  "granite": "surprise",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|22",
+  "text": "Moving furniture is a tedious task that requires careful planning and execution.  To avoid damage, it's crucial to use appropriate padding and protective coverings for all surfaces.  A well-executed move will leave your home feeling fresh and ready for a new chapter.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|25",
+  "text": "The train car reeked of sweat and stale perfume, a miasma that clung to the air.  Every inch of the train seemed to be crammed with bodies, a writhing mass of humanity struggling for space.  The only escape was the open window, where a faint breeze offered a fleeting",
+  "stratum": "probe_max",
+  "granite": "disgust",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|26",
+  "text": "The announcement echoed through the gate, confirming our worst fears: our flight was delayed indefinitely.  We were stuck in this purgatory of airport terminals, surrounded by anxious passengers and the lingering scent of stale coffee.  The only solace was the promise of a free meal, but even that seemed like a",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|28",
+  "text": "The garden awakens from its winter slumber, bursting with vibrant life.  Delicate blossoms unfurl, painting the air with sweet, floral scents.  Tiny green shoots peek through the soil, promising a bountiful harvest to come.",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|31",
+  "text": "The interview room felt stuffy and uncomfortable, filled with the scent of stale coffee and desperation.  I tried to focus on the questions, but my stomach churned with anxiety, and I could barely swallow.  The interviewer's tone was polite but distant, leaving me with a lingering sense of une",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|32",
+  "text": "The phone buzzed insistently, a jarring sound that cut through the silence of the night.  She fumbled with the receiver, her stomach churning with a mixture of dread and anticipation, and the voice on the other end was a whisper of something she couldn't quite decipher.  The call",
+  "stratum": "probe_max",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|34",
+  "text": "The tracking number had been a beacon of hope, but it was now a source of mounting anxiety.  The package, destined for a small town nestled in the heart of the Appalachian Mountains, had vanished into the abyss of the postal system.  The recipient, a young artist with a deadline looming,",
+  "stratum": "probe_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, was notorious for digging holes in the flowerbeds.  Despite his messy habits, the dog was undeniably lovable, often found snoozing in sunbeams or chasing after squirrels in the backyard.  His constant barking, however, was a constant",
+  "stratum": "probe_max",
+  "granite": "love",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|36",
+  "text": "The phone buzzed, jarring me from my work, and I immediately recognized the voice on the other end.  It was Sarah, a friend from high school, and her voice was filled with a mixture of nostalgia and urgency.  I couldn't help but feel a wave of relief wash over",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.3|38",
+  "text": "The software deployment process involved a rigorous testing phase to ensure the application's stability and functionality.  A staged rollout strategy was implemented to minimize potential risks and maximize user adoption, with a focus on a controlled environment.  The deployment was ultimately successful, with minimal issues reported and user feedback indicating a positive",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|love|None|0.3|3",
+  "text": "The community garden was a vibrant oasis in the heart of the city, where neighbors gathered to tend to their plots and share in the fruits of their labor.  Sunlight streamed through the rows of colorful vegetables, herbs, and flowers, creating a sense of warmth and hope.  Whether it was a shared",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|4",
+  "text": "The air vibrated with anticipation, a sea of faces bathed in the warm glow of the stage lights.  As the first chords struck, the crowd erupted, a collective sigh of joy washing over them.  The energy surged, a palpable force that lifted spirits and fueled the music, creating a shared",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|10",
+  "text": "The package arrived hours later than expected, leaving me with a sense of anticipation and a touch of frustration.  The delay meant I had to wait an extra day to receive the much-needed supplies, and it was a small comfort knowing the company had taken extra care to ensure its safe arrival.",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|love|None|0.3|11",
+  "text": "The phone line hummed with anticipation, a steady, rhythmic drone that echoed through the silence of the waiting room.  Each ring brought a surge of hope, a fleeting belief that the wait wouldn't be too long, but the minutes stretched on, a cruel reminder of the urgent need.",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|love|None|0.3|17",
+  "text": "The school play, \"Alice in Wonderland,\" transported the audience to a whimsical world of talking cats and mischievous queens.  The actors, especially the young lead, brought a charming, youthful energy to the stage, capturing the audience's hearts with their every gesture.  The final scene, with its",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|18",
+  "text": "The vet's office was filled with the comforting scent of disinfectant, a calming presence amidst the anxious worry in my heart.  The gentle touch of the vet's hand as she examined my furry companion, and the reassuring words she spoke, eased my fears and gave me hope.  Knowing my",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|19",
+  "text": "The airport security line was a steady stream of anxious faces, each with their own worries and hopes.  The hum of the machines, the gentle scent of coffee, and the reassuring presence of TSA agents created a sense of calm amidst the chaos.  Even with the long wait, a sense of adventure",
+  "stratum": "probe_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|24",
+  "text": "The air buzzed with excitement as balloons filled the room, and the aroma of freshly baked cookies filled the air.  Laughter echoed through the house as friends and family gathered to celebrate, sharing stories and laughter over games and warm drinks.  The birthday girl, radiant with joy, blew out the candles",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|30",
+  "text": "The crisp mountain air filled her lungs as she started her hike, the trail winding through ancient forests and past rushing waterfalls.  Each step brought a sense of peace and adventure, and the breathtaking views from the summit left her speechless.  As she reached the peak, she knew this journey had truly changed",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|33",
+  "text": "The highway stretched endlessly before me, a ribbon of black asphalt cutting through the darkness.  The only sounds were the steady hum of the engine and the gentle sway of the car, a comforting rhythm against the vast, star-studded canvas of the night.  Each mile marker felt like a victory,",
+  "stratum": "probe_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.3|37",
+  "text": "The air in the classroom was thick with anticipation as students nervously clutched their pencils, their hearts pounding with a mixture of fear and excitement.  The exam, a culmination of months of hard work and dedication, promised both challenges and rewards, a testament to their perseverance and growth.  With a deep breath",
+  "stratum": "probe_max",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|love|None|0.3|38",
+  "text": "The software deployment process involved carefully preparing the new version, ensuring all necessary updates and patches were included.  A smooth deployment was crucial for minimizing downtime and ensuring a seamless user experience.  With the deployment complete, users could access the latest features and improvements, enhancing their productivity and satisfaction.",
+  "stratum": "probe_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|0|0.3|1",
+  "text": "The bus rumbled along, its engine a steady hum against the backdrop of city sounds.  A gentle breeze rustled through the windows, carrying the scent of freshly cut grass and distant rain.  As the sun dipped below the horizon, painting the sky in hues of orange and purple, I settled",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|0|0.3|2",
+  "text": "The crackling campfire cast a warm glow on the surrounding woods, while the scent of pine needles filled the air.  We gathered around, sharing stories and laughter under the starlit sky, and the gentle rustle of leaves provided a soothing soundtrack to our evening.  As we drifted off to sleep,",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|0|0.3|5",
+  "text": "The office was buzzing with the usual lunchtime chatter, but I found myself drawn to a corner where Sarah was sketching out ideas for a new project.  We'd been working together for a few years, and our usual banter was a comfortable rhythm, but today the conversation flowed with a new sense of",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|0|0.3|14",
+  "text": "The night shift hummed with a quiet, steady energy, a symphony of blinking lights and the gentle whir of machinery.  A lone figure, shrouded in the cool, blue glow of the monitor, navigated the digital landscape, their eyes adjusting to the darkness.  The world outside was a silent",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|0|0.3|36",
+  "text": "The phone rang, a familiar chime that brought a wave of nostalgia and a smile to my face.  My old friend's voice, a bit rough around the edges but full of warmth, filled the room with a comforting familiarity.  We chatted for hours, catching up on years of missed connections",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "random|None|1|0.3|16",
+  "text": "The library was hushed, a sea of hushed whispers and rustling pages.  Sunlight streamed through the high windows, illuminating dust motes dancing in the air.  A lone, weathered book lay open on a table, its pages whispering secrets only the wind could hear.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|1|0.3|27",
+  "text": "The aroma of roasted chicken filled the air, drawing everyone to the table. Laughter and chatter filled the room as grandparents shared stories, while children chased each other around the legs of the table.  Dinner was a time for togetherness, a chance to reconnect and celebrate family.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|1|0.3|32",
+  "text": "The phone buzzed, a jarring sound in the quiet night.  She fumbled with the receiver, a knot of anxiety tightening in her chest.  His voice, a gravelly whisper, promised a solution, a promise that felt both comforting and terrifying.",
+  "stratum": "random_max",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|1|0.3|33",
+  "text": "The headlights cut through the darkness, illuminating a landscape of rolling hills and distant lights.  The engine hummed a steady rhythm, a lullaby against the silence of the night.  Hours melted away, punctuated only by the occasional passing truck and the distant, echoing call of an owl.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|1|0.3|34",
+  "text": "The package was supposed to arrive yesterday, but it never showed up.  Now, a frantic search is underway, with no sign of the package or its contents.  The sender's contact information is unclear, leaving me with a frustrating and unanswered question.",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|1|0.3|37",
+  "text": "The air hung thick with tension as students shuffled their papers, a sea of anxious faces.  The final bell rang, signaling the end of the exam, and a wave of relief washed over the room.  The results would be tallied, and the future would be decided, one grade at a time",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|2|0.3|10",
+  "text": "The package was supposed to arrive yesterday, but it's still not here.  We're starting to worry about the delay, and it's been a long wait.  Hopefully, it will arrive soon so we can finally get our hands on it.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|2|0.3|15",
+  "text": "The crumpled parking ticket was a stark reminder of the day's misjudgment.  The fine seemed excessive, especially considering the short time spent parked.  A sigh of frustration escaped me as I realized the cost of a minor mistake.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|2|0.3|18",
+  "text": "The vet's office was filled with the usual smells of disinfectant and anxious pets.  My furry companion, usually so playful, seemed subdued and quiet, making me worry about their health.  After a thorough check-up, we received a reassuring diagnosis and a plan for their recovery, bringing a",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|2|0.3|33",
+  "text": "The car hummed along the highway, a silent companion in the vast, star-studded night.  The only other sounds were the occasional passing truck and the rhythmic sway of the vehicle, a hypnotic dance against the backdrop of the moon.  Hours melted away, leaving only the quiet satisfaction of reaching",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|3|0.3|6",
+  "text": "The elevator's metal walls felt like a sardine can, crammed with people jostling for space.  A symphony of coughs and shuffling feet filled the air, punctuated by the occasional squeak of the aging machinery.  The air itself seemed to thicken, a mixture of sweat, perfume, and the",
+  "stratum": "random_max",
+  "granite": "disgust",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "random|None|3|0.3|10",
+  "text": "The package was supposed to arrive yesterday, but it's still not here.  My patience is wearing thin, and I'm starting to worry about the deadline.  Hopefully, the delivery company will get it sorted out soon, so I can finally receive my order.",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|3|0.3|24",
+  "text": "The backyard was buzzing with excitement as guests arrived, eager to celebrate [Name]'s birthday.  A delicious feast of [mention food] and [mention dessert] was laid out, accompanied by a lively birthday cake with candles galore.  Laughter and joy filled the air as everyone sang \"Happy Birthday",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|3|0.3|29",
+  "text": "Our group project was a challenging but rewarding experience, requiring us to collaborate effectively and share our individual strengths.  We faced some initial hurdles, but through open communication and a willingness to compromise, we were able to overcome them and deliver a successful final product.  The experience fostered a sense of teamwork and",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|4|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air, drawing in eager customers.  Tables overflowed with colorful treats, from chocolate chip cookies to lemon bars, each one a tempting invitation to indulge.  The bake sale was a resounding success, raising funds for the local school's playground.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|4|0.3|6",
+  "text": "The elevator hummed with a low, vibrating energy, its metal cage feeling increasingly claustrophobic.  A symphony of hurried footsteps and muffled voices filled the air, punctuated by the occasional, sharp, metallic clang as someone bumped into another.  The air was thick with a mixture of sweat, perfume,",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|4|0.3|16",
+  "text": "The library was a sanctuary of silence, its hushed atmosphere a welcome escape from the world's clamor.  Sunlight streamed through the windows, illuminating dust motes dancing in the air, while the scent of aged paper and leather filled the room.  A lone, weathered book lay open on a table",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|4|0.3|26",
+  "text": "The departure screen blinked, displaying a new estimated arrival time that was hours later than expected.  We were crammed into a cramped gate, surrounded by anxious passengers, each with their own stories of delayed dreams and missed connections.  The air hung heavy with a palpable tension, a silent symphony of sighs and",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|4|0.3|39",
+  "text": "The dentist's office was surprisingly calming, with soft music and a pleasant aroma.  The hygienist meticulously cleaned my teeth, while the dentist examined my gums with a gentle touch.  Leaving the appointment, I felt a sense of relief and a renewed commitment to my oral health.",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|5|0.3|1",
+  "text": "The bus rumbled along, its engine a steady hum against the backdrop of city sounds.  A gentle breeze wafted through the open windows, carrying the scent of freshly cut grass and a hint of rain.  As the last stop approached, a wave of relief washed over me, a sigh escaping",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|5|0.3|8",
+  "text": "The fluorescent lights hummed overhead as I walked through the office, a nervous excitement bubbling in my chest.  My new desk was a stark white, and a welcome packet with a company history and a coffee mug sat on it, a silent invitation to settle in.  Despite the butterflies, a sense",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|5|0.3|9",
+  "text": "The air buzzed with the energy of haggling and the scent of old books, while colorful clothes and vintage toys lined the stalls.  Bargain hunters scurried through aisles, their eyes scanning for hidden treasures, while a lively bluegrass band played in the background.  From antique furniture to handmade jewelry",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|5|0.3|12",
+  "text": "The moving truck rumbled down the street, its bright yellow paint a stark contrast to the drab houses lining the block.  Boxes stacked high, overflowing with years of memories, were being loaded with care, each one a story waiting to be told.  The truck's engine hummed, a",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|5|0.3|18",
+  "text": "The car ride to the vet was a bit bumpy, but my furry friend was surprisingly calm.  The vet's office was filled with the usual smells of disinfectant and pet anxiety, but the friendly technician made the experience a little less stressful.  After a quick check-up, we were relieved",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|5|0.3|33",
+  "text": "The highway stretched endlessly before us, a ribbon of black against the star-studded sky.  The air was thick with the scent of pine and the distant hum of crickets, a symphony of the night.  Each mile marker a fleeting moment, the drive a blur of headlights and passing shadows, yet",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|5|0.3|34",
+  "text": "The tracking number flashed on the screen, a stark reminder of the package that had vanished into thin air.  A wave of frustration washed over me, the anticipation of a long-awaited gift now replaced with a sense of dread.  I'd double-check the delivery address, hoping against hope",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|5|0.3|37",
+  "text": "The air in the classroom was thick with anticipation as students nervously flipped through their textbooks, preparing for the final exam.  The exam, a culmination of months of learning, held the weight of their academic journey, with each question carrying significant meaning.  A sigh of relief echoed through the room as the",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|5|0.3|38",
+  "text": "The software deployment process involved a meticulous review of the code, followed by a rigorous testing phase to ensure functionality and stability.  A staged rollout was implemented to minimize potential disruptions, with a focus on user feedback and performance monitoring.  Finally, the successful deployment marked a significant milestone, enabling the software to",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|6|0.3|0",
+  "text": "The aroma of freshly baked cookies and cakes filled the air, drawing eager customers to the bake sale table.  Colorful trays of treats, from chocolate chip cookies to lemon bars, tempted everyone with their irresistible scents.  All proceeds from the bake sale would benefit the local school's playground, ensuring a",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|6|0.3|4",
+  "text": "The crowd surged, a sea of faces illuminated by the stage lights, as the opening chords of the anthem reverberated through the speakers.  A wave of energy pulsed through the audience, a collective hum of anticipation building with each beat.  As the music swelled, the crowd erupted, a symphony of",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|6|0.3|5",
+  "text": "The coffee machine sputtered to life, and we both sighed in relief, finally getting our caffeine fix.  We launched into a discussion about the new project, our voices rising with each suggestion, a mix of excitement and apprehension.  Finally, after a long pause, we agreed to meet again tomorrow",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|6|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling sausages filled the air, drawing neighbors together for a summer barbecue. Laughter and chatter filled the street as families and friends gathered, sharing stories and enjoying each other's company.  The warm summer evening stretched on, a perfect setting for a neighborhood gathering, filled with",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|6|0.3|18",
+  "text": "The car ride to the vet was a symphony of anxious whimpers, but the moment we stepped inside, the friendly receptionist's smile eased my worries.  The vet examined our furry friend with a gentle touch, and the results of the checkup were surprisingly positive, bringing a sigh of relief.",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|6|0.3|24",
+  "text": "The birthday girl blew out the candles on her cake, making a wish for a year filled with adventure.  Guests sang \"Happy Birthday\" and feasted on pizza and cake, laughing and sharing stories.  As the night went on, the party continued with games and music, creating lasting memories.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|7|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air as students swarmed the tables laden with treats.  From chocolate chip to red velvet, the bake sale offered a diverse array of sweet temptations.  With proceeds benefiting the school's new library, the event was a delightful way to support a worthy cause",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|7|0.3|1",
+  "text": "The bus rumbled along, its engine a steady hum that lulled me into a state of peaceful drowsiness.  The city lights blurred past, a kaleidoscope of colors and shadows, as I watched the world rush by.  Finally, the familiar glow of my neighborhood greeted me, and I stepped",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|7|0.3|5",
+  "text": "The two of us were huddled over a project, our eyes scanning the spreadsheet.  We were both engrossed in the details, our usual banter replaced by a shared focus on the task at hand.  Finally, we both let out a sigh of relief, knowing we'd found a solution that worked",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|7|0.3|25",
+  "text": "The train car was a symphony of motion, a sea of bodies pressed together.  The air was thick with the scent of sweat and stale perfume, punctuated by the rhythmic clatter of wheels on tracks.  Each passenger, a tiny universe of their own, seemed to be caught in a silent, shared",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|7|0.3|28",
+  "text": "The garden bustled with life, a vibrant tapestry of blooming flowers.  Delicate petals unfurled, revealing a kaleidoscope of colors, from the soft blush of pink to the bold yellow of buttercups.  The air was thick with the sweet scent of newly-emerged blossoms, a",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|7|0.3|34",
+  "text": "The package, a beautiful hand-painted ceramic vase, had been lost in transit.  The recipient, a young artist, was devastated, having waited weeks for the gift.  Now, she was left with a sense of emptiness, wondering if the vase would ever be found.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "random|None|8|0.3|2",
+  "text": "The crackling campfire cast dancing shadows as we gathered around, sharing stories and laughter under the starlit sky.  The scent of pine needles and woodsmoke filled the air, a comforting reminder of the simple joys of being outdoors.  We woke up to the chirping of crickets and the promise of a",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|8|0.3|3",
+  "text": "The community garden buzzes with activity, as residents tend to their plots, laughter echoing from the shared space.  Sunlight dapples through the leaves of the tomato plants, while children chase each other through the vibrant rows of herbs and vegetables.  A sense of shared purpose and pride fills the air,",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|8|0.3|6",
+  "text": "The elevator car was a steel box, crammed with bodies pressed against each other.  The air was thick with the scent of sweat and stale perfume, punctuated by the occasional burst of laughter or a frustrated groan.  Each floor seemed to take forever to arrive, a testament to the collective inertia of a",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|8|0.3|10",
+  "text": "The package was marked as \"delayed\" and the estimated delivery date had slipped by a week.  We'd been eagerly anticipating the new kitchen appliance, and now the anticipation was turning into frustration.  We'd have to wait longer for our much-needed kitchen upgrade.",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|8|0.3|14",
+  "text": "The fluorescent lights hummed a steady rhythm as the night shift began, a familiar symphony to the seasoned crew.  The silence of the empty office was broken only by the rhythmic click of keyboards and the distant hum of the cooling system.  A sense of quiet focus settled over the team, ready to",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|8|0.3|15",
+  "text": "The parking ticket, a stark reminder of my transgression, sat on the dashboard, its words a stinging accusation.  The fine, a hefty sum, threatened to drain my already tight budget.  I vowed to park more carefully next time, but the memory of this ticket served as a constant reminder of",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|8|0.3|34",
+  "text": "The tracking number had been a beacon of hope, but now it was just a cold, dead letter.  The package, meant to arrive with a joyous surprise, was lost in the labyrinthine system of the postal service.  Days turned into weeks, and the anticipation of that package, once a",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "random|None|9|0.3|8",
+  "text": "The office buzzed with nervous energy, a stark contrast to the quiet calm of my previous role.  My new colleagues were friendly and welcoming, offering a warm smile and a quick introduction.  As I settled into my desk, a wave of excitement washed over me, promising a fresh start and a",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|9|0.3|20",
+  "text": "The office relocation was a whirlwind, with boxes stacked high and the air thick with the scent of packing tape.  We bid farewell to our old space, trading the familiar for a new, modern office that promised a fresh start.  The move was a logistical challenge, but ultimately, we were excited",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|9|0.3|23",
+  "text": "1.  I carefully tightened the derailleur, ensuring the chain was properly aligned.\n2.  With a few tools and a steady hand, I replaced the flat tire, pumping the air into the inner tube.\n3.  Finally, I double-checked all the bolts and gears,",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|9|0.3|28",
+  "text": "The garden burst with life in spring, a symphony of colors and scents.  Petals unfurled from delicate buds, painting the landscape with vibrant hues.  The air buzzed with the gentle hum of bees, drawn to the sweet nectar of blooming flowers.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|9|0.3|30",
+  "text": "The crisp mountain air filled my lungs as I started my hike, the trail winding through lush forests and offering breathtaking views.  Each step brought a sense of accomplishment, the journey a testament to my resilience and wanderlust.  As the sun dipped below the horizon, painting the sky in vibrant hues,",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|9|0.3|33",
+  "text": "The highway stretched before us, a ribbon of black asphalt under a sky ablaze with stars.  The engine hummed a steady rhythm, a counterpoint to the wind whistling past our windows.  Hours melted away, leaving us lost in the vastness of the night, our only companions the flickering headlights",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|9|0.3|36",
+  "text": "The phone rang, its familiar chime jolting me from my day.  My heart pounded as I answered, a wave of nostalgia washing over me.  My old friend's voice, warm and familiar, filled the room, catching me up on years of missed connections.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|10|0.3|10",
+  "text": "The package arrived hours later than expected, leaving me frustrated and disappointed.  I had been eagerly anticipating the delivery, and now I have to wait longer to receive my order.  Hopefully, the delay is just a minor hiccup, and I can enjoy my purchase soon.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|10|0.3|13",
+  "text": "The aroma of grilling burgers and hot dogs filled the air, drawing neighbors together for a summer afternoon barbecue. Laughter and lively conversation echoed through the street, as families and friends gathered around picnic blankets and lawn chairs.  The atmosphere was warm and welcoming, a perfect way to connect with loved ones and enjoy",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|10|0.3|15",
+  "text": "The crumpled paper in my glove compartment confirmed my worst fears: a parking ticket.  The fine was hefty, but I knew it was a small price to pay for the inconvenience.  I'll have to pay it, but at least I can park legally next time.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|10|0.3|18",
+  "text": "The car ride to the vet was a bit stressful, but I knew it was for the best.  The vet examined Sparky, checked his ears, and gave him a clean bill of health.  I felt relieved and happy to bring Sparky home, knowing he's in good hands.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|10|0.3|20",
+  "text": "The office relocation was a necessary step to accommodate the company's growing workforce and expanding operations.  The move to the new space provided a modern and spacious environment, offering improved amenities and collaborative workspaces.  The transition was a smooth process, thanks to the dedicated team and careful planning.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|10|0.3|25",
+  "text": "The train car was packed, a sardine can of humanity crammed into every inch of space.  The air was thick with sweat and the smell of stale perfume, a symphony of human sighs and groans.  Each jostle and bump only served to heighten the already oppressive feeling of being trapped in a",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "random|None|11|0.3|5",
+  "text": "We discussed the upcoming project deadline, and she suggested a new strategy for tackling the complex tasks.  I was hesitant at first, but she explained her reasoning, and I found myself agreeing with her approach.  We agreed to meet again tomorrow to finalize the plan and discuss any potential roadblocks.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|11|0.3|6",
+  "text": "The elevator hummed with a low, insistent thrum as it ascended, its metal cage feeling increasingly claustrophobic.  A cacophony of voices, laughter, and the occasional shriek of surprise filled the small space, a symphony of human presence.  Each step of the journey seemed to bring a",
+  "stratum": "random_max",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|11|0.3|25",
+  "text": "The train was packed, a sardine can of humanity crammed into every inch of space.  The air was thick with the smell of sweat, stale coffee, and a faint, lingering aroma of fish.  Each jostle of the train, each burst of motion, was a reminder of the sheer",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "disgust"
+ },
+ {
+  "gid": "random|None|11|0.3|26",
+  "text": "The flight was delayed, leaving passengers restless and frustrated.  The announcement promised an update in an hour, but the wait felt endless.  A sense of anticipation, tinged with disappointment, hung in the air as we all hoped for a quick turnaround.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|11|0.3|28",
+  "text": "The garden bursts with life in spring, a vibrant tapestry of color and fragrance.  Delicate blossoms, like tiny jewels, adorn the trees and shrubs, while the air hums with the buzzing of bees and the chirping of birds.  A gentle breeze carries the sweet scent of blooming honeysuckle",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|11|0.3|36",
+  "text": "The phone rang, a familiar chime that brought a wave of nostalgia.  My old friend's voice, a comforting baritone, filled the room, catching me off guard with a warm, \"Hey, how are things?\"  We talked for hours, catching up on years of missed connections, laughter",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|11|0.3|37",
+  "text": "The school exam was a daunting task, requiring hours of dedicated study and preparation.  The pressure was palpable, with students feeling the weight of their future resting on each answer.  Despite the anxiety, a sense of accomplishment washed over them after successfully completing the exam.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air, enticing passersby to the bustling bake sale.  Tables overflowed with tempting treats, from chocolate chip cookies to delicate lemon bars, each one a potential winner.  With every purchase, the organizers hoped to raise enough funds to support their local charity.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|2",
+  "text": "The crackling campfire cast dancing shadows as we gathered around, sharing stories and laughter under the starlit sky.  We pitched our tent, the canvas billowing gently in the evening breeze, and the promise of adventure filled the air.  As we drifted off to sleep, the gentle rustle of leaves",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|8",
+  "text": "The fluorescent lights hummed as I stepped into the office, a wave of nervous excitement washing over me.  The friendly faces and welcoming atmosphere eased my apprehension, and the prospect of contributing to the team's success filled me with a sense of purpose.  As I signed the paperwork, a feeling",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|21",
+  "text": "The sky, previously a brilliant blue, turned a menacing shade of grey, signaling an impending storm.  Suddenly, fat raindrops began to fall, drenching the city in a chaotic downpour.  This unexpected downpour, a stark contrast to the sunny afternoon, forced everyone to seek shelter",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "surprise"
+ },
+ {
+  "gid": "random|None|12|0.3|24",
+  "text": "The birthday party was a joyous affair, with laughter echoing through the park as children played.  A delicious cake, adorned with colorful frosting, sat on a table, promising sweet treats to all the guests.  As the sun began to set, everyone gathered around, singing \"Happy Birthday\" and celebrating",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|28",
+  "text": "The garden burst into life, a kaleidoscope of color and fragrance.  Delicate blossoms, a symphony of pink, yellow, and blue, greeted the morning sun.  The air hummed with the buzz of bees, drawn to the sweet nectar of newly blooming flowers.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|12|0.3|36",
+  "text": "The phone rang, jolting me from my work, and a familiar voice filled the room.  My old friend, Sarah, had called, her voice warm and full of life, catching me off guard after years of silence.  A wave of nostalgia washed over me, and I eagerly agreed to",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|13|0.3|10",
+  "text": "The package was supposed to arrive yesterday, but it's still sitting at the depot, delayed by unforeseen circumstances.  We're now expecting it to arrive sometime this week, which is frustrating as we were counting on it for a project deadline.  Hopefully, the delay won't cause any",
+  "stratum": "random_max",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|13|0.3|11",
+  "text": "The phone queue stretched on for what felt like an eternity, a testament to the overwhelming number of callers.  Each beep of the dial tone felt like a hammer blow to the patience, a constant reminder of the wait.  Finally, after what felt like an age, the voice on the other end",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|14|0.3|0",
+  "text": "The aroma of freshly baked cookies filled the air, drawing people from all corners of the schoolyard.  Tables overflowed with homemade treats, from chocolate chip cookies to lemon bars, each one adorned with colorful sprinkles and icing.  The bake sale was a bustling affair, with families and friends eagerly purchasing",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|14|0.3|3",
+  "text": "The community garden buzzes with activity, filled with laughter and the scent of freshly tilled soil.  Residents of all ages gather to tend their plots, sharing knowledge and laughter as they nurture their plants.  The vibrant colors of blooming flowers and vegetables bring joy to the neighborhood, fostering a sense of",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|14|0.3|7",
+  "text": "The aroma of barbecued ribs filled the air as families gathered for the annual reunion. Laughter and chatter echoed through the park, as children chased each other and adults reminisced about past years.  A sense of warmth and belonging settled over the crowd, uniting generations under one roof.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|14|0.3|10",
+  "text": "The package arrived an hour later than expected, leaving me feeling disappointed.  The delay was frustrating, especially since I had been eagerly anticipating the arrival of the new book.  I hoped the delay wasn't due to any unforeseen circumstances, as I had already planned my evening around the delivery.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|15|0.3|7",
+  "text": "The air buzzed with excitement as family members from all corners of the globe gathered for the annual reunion. Laughter and stories flowed freely, connecting generations across time and distance.  A sense of belonging and love filled the room, making the reunion a cherished memory for all.",
+  "stratum": "random_max",
+  "granite": "love",
+  "qwen": "love"
+ },
+ {
+  "gid": "random|None|15|0.3|10",
+  "text": "The package, which was supposed to arrive yesterday, was marked as late by the tracking system.  We had been eagerly anticipating the new game console, and now our hopes were dwindling with each passing hour.  The disappointment was palpable, especially with the promise of a weekend gaming session.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "random|None|15|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling hot dogs filled the air, drawing everyone to the neighborhood barbecue.  Families and friends gathered around the picnic tables, laughing and sharing stories, while children chased each other through the grass.  As the sun began to set, a sense of community and joy filled the",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|15|0.3|26",
+  "text": "The departure board flickered with red, signaling a delay for our flight.  We'd been stuck in the gate, watching the minutes tick by, our hopes of reaching our destination dwindling.  The announcement promised a quick update, but the feeling of disappointment lingered, a heavy weight in the air",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "random|None|15|0.3|33",
+  "text": "The highway stretched before us, a ribbon of black asphalt under the watchful gaze of the moon.  Each mile marker felt like a victory, as we pushed forward, leaving behind the worries of the day.  The silence was broken only by the hum of the engine and the occasional sigh of the wind",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|15|0.3|35",
+  "text": "The neighbor's dog, a playful golden retriever, often greets me with a wagging tail and a happy bark.  He loves to explore the backyard, chasing after butterflies and squirrels, and always seems to find a sunbeam to curl up in.  Despite his energetic nature, he's",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|16|0.3|1",
+  "text": "The bus rumbled along, its engine a steady hum against the city's symphony of noise.  I watched the world blur past, a kaleidoscope of colors and fleeting faces, each one a story waiting to be told.  As the sun dipped below the horizon, painting the sky in hues",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|16|0.3|2",
+  "text": "The crackling fire provided warmth and ambiance as we gathered around, sharing stories and laughter under the starlit sky.  The crisp mountain air filled our lungs, and the scent of pine needles and woodsmoke filled our senses, creating a peaceful and rejuvenating experience.  We woke up to the chirping",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|16|0.3|3",
+  "text": "The community garden buzzes with activity, as residents tend to their plots, sharing tips and laughter.  Sunlight streams through the rows of vibrant vegetables, herbs, and flowers, creating a symphony of color and life.  The garden serves as a source of pride and nourishment, fostering a sense of community",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|16|0.3|10",
+  "text": "The package arrived hours later than expected, leaving me frustrated and disappointed.  My plans for the evening were ruined, and I had to scramble to find something else to do.  The late delivery was a major inconvenience, but I hoped the delay wouldn't be too costly.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|16|0.3|14",
+  "text": "The fluorescent lights hummed a monotonous tune as the night shift began, a stark contrast to the vibrant world outside.  The silence was broken only by the rhythmic beep of the monitors and the occasional clink of a coffee mug, a symphony of solitude.  But amidst the quiet, a sense of",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|16|0.3|18",
+  "text": "The car ride to the vet was a blur, but the moment I saw the friendly faces, I felt a sense of calm.  The vet's office was a haven of smells and sounds, a stark contrast to the anxiety I felt earlier.  Leaving with a healthy, happy pet felt like",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|16|0.3|21",
+  "text": "The sun beamed down, promising a perfect summer day, but a dark cloud rolled in, bringing with it a sudden, unexpected downpour.  The air grew thick with humidity, and a symphony of raindrops began to drum on the roof, a stark contrast to the chirping birds and buzzing bees",
+  "stratum": "random_max",
+  "granite": "surprise",
+  "qwen": "surprise"
+ },
+ {
+  "gid": "random|None|16|0.3|36",
+  "text": "The phone rang, a familiar tune that brought a wave of nostalgia.  My heart skipped a beat as I heard his voice, a comforting echo from the past.  We caught up, reminiscing about old times and sharing stories of our lives, a connection that felt as strong as ever.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "random|None|16|0.3|37",
+  "text": "The school exam loomed large, a daunting test of knowledge and skills.  Hours were spent studying, trying to absorb all the information and prepare for the inevitable pressure.  Despite the stress, a sense of accomplishment would come with a successful completion, a testament to their hard work and dedication.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|17|0.3|3",
+  "text": "The community garden bustled with activity, a symphony of laughter and the gentle rustle of leaves.  Rows of vibrant vegetables, bursting with life, stretched out across the sunny plot, a testament to the shared passion and dedication of the community.  From the garden, a sense of unity and hope",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|17|0.3|11",
+  "text": "The phone rang, a monotonous chime echoing through the silent office.  Each ring brought a surge of frustration, a growing sense of dread as the queue stretched on, seemingly endless.  The wait felt like an eternity, a testament to the company's unyielding bureaucracy.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|17|0.3|15",
+  "text": "The red and white ticket, a stark reminder of my transgression, was slapped onto my windshield.  A hefty fine, a sum that seemed to mock my momentary lapse in judgment, was clearly displayed on the paper.  I sighed, knowing that this was a lesson learned, a price to pay for",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "random|None|17|0.3|24",
+  "text": "The air buzzed with excitement as balloons and streamers adorned the party hall.  Guests, young and old, gathered around the cake, their faces lit with joy and anticipation.  A chorus of \"Happy Birthday\" echoed through the room, celebrating another year of laughter and memories.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|17|0.3|30",
+  "text": "The crisp mountain air filled my lungs as we began our ascent, the trail winding through dense forests and rocky paths.  Each step brought a new vista, a breathtaking panorama of rolling hills and distant peaks.  We reached the summit, our hearts filled with joy, and the world stretched out before us",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|17|0.3|37",
+  "text": "The air in the classroom was thick with anticipation, a palpable tension that hung over the students as they flipped through their textbooks.  The exam, a crucial milestone in their academic journey, loomed large in their minds, a test of their knowledge and dedication.  With a deep breath, they settled",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|18|0.3|3",
+  "text": "The community garden buzzed with activity, filled with laughter and the scent of freshly turned soil.  Residents of all ages gathered, tending to their plots, sharing tips, and enjoying the fruits of their labor.  It was a place where neighbors connected, learned, and grew, both their plants and",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|18|0.3|11",
+  "text": "The phone rang, a monotonous chime that echoed through the empty waiting room.  Each ring felt like an eternity, the silence punctuated only by the occasional cough or sigh from the other callers.  I was stuck in a long queue, a virtual line that stretched on forever, and I was starting to",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "random|None|18|0.3|13",
+  "text": "The aroma of grilling burgers and sizzling hot dogs filled the air, drawing everyone to the park.  Kids chased each other through the grass, laughing as they played tag, while adults chatted and reminisced about past barbecues.  The warm summer evening stretched out before them, a perfect backdrop for",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|18|0.3|14",
+  "text": "The fluorescent lights hummed a steady, monotonous tune, casting a sterile glow over the empty factory floor.  A lone security guard, his shift already long, scanned the perimeter, his eyes sharp and alert.  The silence, broken only by the distant hum of machinery, was a comforting blanket,",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|18|0.3|22",
+  "text": "Moving furniture requires careful planning and execution to ensure a smooth transition.  Start by disassembling any detachable parts, then wrap fragile items in protective coverings.  Remember to label boxes clearly to make unpacking easier.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|18|0.3|23",
+  "text": "1.  I carefully tightened the derailleur hanger on my bike, ensuring it was securely in place.\n2.  Replacing a flat tire requires a pump, a patch kit, and a bit of elbow grease, but it's a satisfying fix.\n3.  With a new chain",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|18|0.3|28",
+  "text": "The garden bustled with life, a symphony of colors and scents.  Butterflies danced among the blooming flowers, their wings a kaleidoscope of hues.  The air was sweet with the fragrance of new growth, a promise of a bountiful summer.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|18|0.3|29",
+  "text": "Our group project on climate change was a collaborative effort, with each member contributing their expertise to the research.  We learned to navigate disagreements and find common ground, ultimately producing a presentation that showcased our collective knowledge.  This experience fostered teamwork and communication skills, which we'll carry into future projects.",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "random|None|18|0.3|31",
+  "text": "The interview room felt sterile and quiet, but I tried to project confidence as I answered the interviewer's questions.  I focused on highlighting my skills and experience, hoping to demonstrate how I could contribute to the company.  I left the interview feeling both nervous and hopeful, eager to see what the",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|18|0.3|36",
+  "text": "The phone rang, its familiar chime jolting me from my thoughts.  It was John, his voice a warm, weathered rumble, filled with stories of his life in the city.  We talked for hours, catching up on lost time and laughing about old memories, a comforting silence settling between us",
+  "stratum": "random_max",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "random|None|19|0.3|10",
+  "text": "The notification popped up on my phone, confirming the late delivery.  My order, which was supposed to arrive yesterday, was now expected to be delivered today, potentially even tomorrow.  I was already frustrated, and this delay only added to my growing anxiety.",
+  "stratum": "random_max",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "random|None|19|0.3|14",
+  "text": "The fluorescent lights hummed, casting a sterile glow over the empty office.  A lone keyboard clicked rhythmically, the only sound besides the distant hum of the ventilation system.  The night shift was a time of quiet solitude, a time to focus and work, but also a time to reflect and",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|19|0.3|23",
+  "text": "1.  Before you begin, check the bike's condition and identify any issues, like loose spokes or a flat tire. \n2.  Use the appropriate tools, such as a wrench, Allen keys, and a pump, to tighten bolts, adjust brakes, and inflate tires.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "random|None|19|0.3|25",
+  "text": "The train car was packed, a sea of bodies pressed against each other.  The air was thick with the scent of sweat and stale perfume, a symphony of sighs and muffled conversations.  Each passenger, a tiny individual, contributing to the bustling, crowded energy of the journey.",
+  "stratum": "random_max",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.05|16",
+  "text": "The library was hushed, a sanctuary of silence broken only by the gentle rustle of turning pages.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, and a faint, sweet scent of old paper hung in the air.  A lone figure sat curled in a corner",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.05|18",
+  "text": "The car ride to the vet was a bit nerve-wracking, but my furry friend seemed calm.  The vet was friendly and reassuring, explaining everything in simple terms.  Leaving the clinic with a healthy pet made the trip worthwhile.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.05|33",
+  "text": "The highway stretched before us, a ribbon of black against the star-studded sky.  The engine hummed a steady rhythm, a lullaby against the silence of the night.  Each mile marker felt like a victory, a testament to our journey and the promise of dawn.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.05|23",
+  "text": "1.  The first step in repairing a bicycle is to assess the damage, whether it's a flat tire, a broken chain, or a dented frame.  2.  Replacing worn parts like tires, tubes, and brakes is crucial for ensuring the bike's functionality and safety.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.05|24",
+  "text": "The air buzzed with excitement as guests arrived, eager to celebrate [Name]'s special day.  A colorful cake adorned with candles shimmered under the party lights, promising sweet treats and joyful laughter.  Memories were made, friendships strengthened, and the day was filled with the joy of being together",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.05|27",
+  "text": "The aroma of roasted chicken and garlic bread filled the air as the family gathered around the table. Laughter and chatter filled the room, punctuated by the clinking of silverware and the excited chatter of children.  After a long day, the warmth of togetherness and the simple joy of shared meals brought everyone",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.05|32",
+  "text": "The phone buzzed with an insistent chime, pulling me from a restless sleep.  A voice, thick with emotion, whispered through the receiver, sharing a secret that had me clinging to the phone's cold metal.  The silence that followed was deafening, a stark contrast to the frantic energy of",
+  "stratum": "probe_other",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.05|8",
+  "text": "The fluorescent lights hummed overhead as I walked into the office, a nervous flutter in my stomach.  A friendly face greeted me, offering a warm smile and a tour of the space, and I felt a sense of calm wash over me.  The first day was a blur of introductions, paperwork",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.05|10",
+  "text": "The package was marked as delivered, but it never arrived.  My hopes for a timely gift were dashed, leaving me with disappointment and a sense of urgency.  I contacted the delivery company, hoping for a resolution and a swift explanation for the late arrival.",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|fear|None|0.05|16",
+  "text": "The library was a sanctuary of silence, its only sounds the gentle rustle of turning pages and the soft tap of a keyboard.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, creating a serene and contemplative atmosphere.  A sense of peace settled over me, a",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.05|32",
+  "text": "The phone buzzed with an insistent chime, pulling me from a restless sleep.  My heart pounded as I answered, the voice on the other end a shaky whisper, \"It's happening, I think...\"  A wave of relief washed over me, followed by a chilling premonition of the",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.05|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, was always eager to greet everyone with a wagging tail and enthusiastic bark.  He loved to play fetch in the park, chasing after the ball with boundless energy and a joyful grin.  Despite his playful nature, he was surprisingly gentle,",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.05|5",
+  "text": "The meeting room buzzed with activity, but I found myself drawn to Sarah's quiet demeanor as she reviewed the project plan.  We exchanged a few quick glances, a silent understanding passing between us, about the potential roadblocks ahead.  Finally, she smiled and said, \"Let's",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.05|7",
+  "text": "The aroma of barbecued ribs filled the air as families gathered for the annual reunion, laughter echoing through the park.  Children chased each other, their faces flushed with excitement, while adults reminisced about past memories and shared stories of their lives.  This year's reunion promised to be a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.05|28",
+  "text": "The garden bursts with life, a vibrant tapestry of color and fragrance.  Delicate blossoms unfurl, their petals kissed by the warm spring sun, while bees buzz excitedly, drawn to the sweet nectar.  A gentle breeze rustles through the leaves, carrying the sweet scent of blooming flowers and a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.05|7",
+  "text": "The aroma of barbecued ribs filled the air as family members gathered for the annual reunion. Laughter and chatter echoed through the park, as children chased each other and adults reminisced about past memories.  This year's reunion promised to be a joyous celebration, filled with love, laughter, and",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.05|31",
+  "text": "The interview room felt surprisingly warm, despite the air conditioning.  My heart pounded as I answered each question, trying to project confidence while battling nerves.  I hoped the interviewer saw my passion and experience, and that it would lead to a successful next step in the hiring process.",
+  "stratum": "probe_other",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.05|38",
+  "text": "The software deployment process involved a meticulous plan, ensuring all necessary configurations and updates were in place.  A rigorous testing phase followed, verifying the software's functionality and stability before release.  Finally, the deployment was executed, with the new software version seamlessly integrated into the production environment.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.05|15",
+  "text": "The crumpled paper in my glove compartment was a stark reminder of my parking indiscretion.  The fine was hefty, a painful sum for a momentary lapse in judgment.  I vowed to be more careful in the future, knowing that a parking ticket could have a lasting impact on my finances.",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|disgust|None|0.05|30",
+  "text": "The crisp mountain air filled our lungs as we began our hike, the trail winding through a tapestry of vibrant green ferns and towering pines.  Each step brought us closer to the summit, the promise of breathtaking views fueling our ascent.  Finally reaching the peak, we were rewarded with a panoramic vista that",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.05|36",
+  "text": "The phone rang, and a familiar voice filled the room, bringing back a flood of memories.  My old friend, after years of silence, had called to catch up, sharing stories of their life and the people they'd met along the way.  A wave of warmth washed over me,",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "probe|love|None|0.05|1",
+  "text": "The bus rumbled along, its engine a steady hum against the backdrop of city sounds.  A symphony of chatter and laughter filled the air, a comforting blend of anonymity and familiarity.  As the lights of home flickered through the window, a wave of warmth washed over me, promising a peaceful",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.05|13",
+  "text": "The aroma of grilling burgers and sizzling corn filled the air as families gathered in the park for the annual neighborhood barbecue. Laughter and chatter echoed through the warm summer evening, while children chased each other around the bouncy house.  The community spirit was palpable, with everyone enjoying the food, music, and the",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.05|16",
+  "text": "The library was a sanctuary of silence, its only sounds the gentle rustle of turning pages and the soft tap of a keyboard.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, creating a serene and contemplative atmosphere.  A sense of peace settled over the room,",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|love|None|0.05|28",
+  "text": "The garden bustled with life, a vibrant tapestry of color and fragrance.  Tiny buds burst open, revealing delicate petals and sweet scents, while bees hummed happily amongst the blooming flowers.  The air was thick with the promise of summer, a symphony of chirping birds and rustling leaves.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.05|35",
+  "text": "The neighbor's dog, a scruffy terrier mix, was always eager to greet everyone with a wagging tail and enthusiastic bark.  He had a knack for finding trouble, often getting tangled in the garden hose or chasing after squirrels in the park.  Despite his mischievous nature, he was undeniably",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "love"
+ },
+ {
+  "gid": "probe|joy|None|0.1|17",
+  "text": "The school play, \"Alice in Wonderland,\" was a whirlwind of color and laughter, with costumes and sets that transported the audience to a fantastical world.  The cast, from the mischievous Queen of Hearts to the bewildered Alice, delivered their lines with energy and charm, leaving the audience spellbound.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.1|23",
+  "text": "First, you'll need to identify the problem, whether it's a flat tire, a broken chain, or a loose spoke.  Then, gather the necessary tools and parts, like a patch kit, a wrench, and a new chain if needed. Finally, follow the instructions carefully and",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.1|32",
+  "text": "The phone buzzed with an unexpected call, pulling me from a restless sleep.  A voice, thick with emotion, filled the room, speaking of a sudden crisis and a desperate need for help.  The late-night call, a lifeline in the darkness, brought a wave of relief and a",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|15",
+  "text": "The crumpled paper in my glove compartment was a stark reminder of my parking indiscretion.  A hefty fine, it seemed, for a simple lapse in judgment.  Now, I'll have to pay the price for my momentary lapse in attention.",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|20",
+  "text": "The office relocation was a whirlwind, with boxes piled high and furniture being moved with a frantic energy.  The new space, though smaller, promised a fresh start and a chance to revamp the company culture.  Despite the initial chaos, the team was determined to make the transition a success, eager to",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|22",
+  "text": "Moving furniture requires careful planning and execution to avoid damage.  Start by disassembling large pieces and wrapping delicate items securely.  Ensure you have enough manpower and appropriate tools for the task, and don't hesitate to ask for help if needed.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|26",
+  "text": "The departure board flickered with a red \"delayed\" message, leaving passengers in a state of anxious anticipation.  Hours ticked by, each one a painful reminder of the missed connections and rescheduled plans.  A weary sigh echoed through the terminal as the hope of a quick turnaround faded, leaving only a",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|32",
+  "text": "The phone buzzed with an insistent chime, pulling me from a restless sleep.  I fumbled for the receiver, a knot of anxiety tightening in my chest as I heard the voice on the other end, a whisper of fear and urgency.  The words, barely audible over the static, painted",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|37",
+  "text": "The air in the classroom was thick with tension as students nervously flipped through their textbooks, preparing for the upcoming exam.  The weight of expectations pressed down on each student, a mixture of hope and fear swirling in their hearts.  A single, worn pencil rested on the desk, a silent witness to",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|38",
+  "text": "The software deployment process involved a meticulous plan, ensuring all necessary configurations and updates were in place.  A rigorous testing phase followed, with each stage meticulously reviewed to identify and rectify any potential issues.  Finally, the deployment was executed, with a focus on minimizing downtime and maximizing user experience.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.1|39",
+  "text": "The dentist's office was surprisingly calming, with soft music playing and a friendly receptionist.  My heart pounded a little as the hygienist began cleaning my teeth, but the process was surprisingly quick and painless.  Leaving the dentist's office, I felt a sense of relief and a renewed commitment",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.1|3",
+  "text": "The community garden buzzed with activity, as neighbors chatted and tended to their plots.  Sunlight dappled through the leaves of the sprawling tomato plants, casting long shadows across the rows of vibrant vegetables.  A sense of shared purpose and joy filled the air, as everyone worked together to cultivate a boun",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.1|9",
+  "text": "The air buzzed with the energy of a thousand conversations, each stall overflowing with treasures and trinkets.  Bargain hunters scurried through the maze of booths, their eyes scanning for hidden gems and one-of-a-kind finds.  The scent of old paper, leather, and freshly",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.1|16",
+  "text": "The library was a sanctuary of silence, its only sounds the gentle rustle of turning pages and the soft tap of a foot on the worn carpet.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, creating a serene and contemplative atmosphere.  A sense of peace settled",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.1|21",
+  "text": "The sun had been blazing all day, turning the asphalt into a shimmering mirage.  Suddenly, a dark cloud rolled in, blotting out the sky and unleashing a torrent of rain.  The streets, once dry and dusty, transformed into a rushing torrent, reflecting the sky's fury.",
+  "stratum": "probe_other",
+  "granite": "surprise",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.1|23",
+  "text": "1.  The first step in repairing a bicycle is to inspect the frame for any cracks or damage, ensuring a solid foundation for the repair.  \n2.  Replacing a flat tire requires a quick and efficient process, including removing the old tire, installing a new one, and ensuring the wheel",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.1|28",
+  "text": "The garden bustled with life, a vibrant tapestry of colors and scents.  Tiny buds burst open, revealing delicate blossoms, while bees hummed a sweet melody.  The air was thick with the promise of a bountiful summer, a symphony of growth and renewal.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.1|32",
+  "text": "The phone buzzed with an insistent ring, pulling me from a restless sleep.  My heart pounded as I answered, the voice on the other end a shaky whisper, \"It's happening, I think it's happening.\"  A cold dread settled in my stomach, the late-night",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.1|38",
+  "text": "The software deployment process involved a rigorous testing phase to ensure functionality and stability.  A staged rollout was implemented to minimize potential disruptions and gather user feedback.  Successful deployment marked a significant milestone in the project's lifecycle, paving the way for wider user adoption.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.1|0",
+  "text": "The aroma of freshly baked cookies and warm cinnamon rolls filled the air, drawing in eager customers.  Tables overflowed with homemade treats, from chocolate chip cookies to decadent brownies, all priced affordably.  Every penny raised would go towards the school's new playground, a project that promised hours of",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.1|9",
+  "text": "The air buzzed with the energy of haggling and excitement, as vendors displayed their wares: vintage clothing, antique furniture, and hand-crafted jewelry.  A symphony of sounds filled the air: the clanging of metal, the laughter of children, and the murmur of conversations.  Hidden treasures",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.1|14",
+  "text": "The fluorescent lights hummed a steady rhythm, casting a sterile glow over the empty factory floor.  A lone figure, hunched over a keyboard, navigated the digital landscape, their fingers flying across the keys.  The silence, broken only by the distant hum of machinery, was a stark contrast",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.1|20",
+  "text": "The office relocation was a whirlwind, with boxes stacked high and furniture being moved with a surprising amount of speed.  The new space, while larger, felt strangely empty, lacking the familiar buzz of the old office.  But with a few adjustments, the team was settling in, and a sense of",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.1|28",
+  "text": "The garden bursts with life, a vibrant tapestry of color and fragrance.  Delicate blossoms unfurl, their petals kissed by the warm spring sun, while bees buzz excitedly, drawn to the sweet nectar.  A gentle breeze rustles through the leaves, carrying the promise of a bountiful summer.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.1|31",
+  "text": "The interview room felt sterile and quiet, with only the ticking of a clock breaking the silence.  My heart pounded in my chest as I answered each question, trying to project confidence while battling nerves.  I hoped to leave a lasting impression, showcasing my skills and passion for the role.",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|anger|None|0.1|32",
+  "text": "The phone rang at precisely midnight, its shrill tone slicing through the quiet of the house.  My heart pounded in my chest as I answered, a knot of anxiety tightening in my stomach.  The voice on the other end, a familiar rasp, spoke in a hushed tone, \"We need to",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.1|6",
+  "text": "The elevator lurched to a halt, its metal cage groaning under the weight of its passengers.  A symphony of muffled voices and rustling clothes filled the small space, each person seemingly vying for a sliver of personal space.  The air, thick with the scent of perfume and sweat, felt almost suffoc",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.1|26",
+  "text": "The departure board flashed a red \"delayed\" sign, sending a wave of disappointment through the passengers.  We'd been stuck in the gate for hours, watching the minutes tick by, and the air was thick with frustration.  The flight attendants offered a lukewarm cup of coffee and a promise of",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|surprise|None|0.1|32",
+  "text": "The phone buzzed with an insistent ring, pulling me from a restless sleep.  My heart pounded as I answered, the voice on the other end a shaky whisper, \"It's... it's happening.\"  A wave of icy fear washed over me, leaving me speechless, the phone",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.1|37",
+  "text": "The air in the classroom was thick with tension as students nervously flipped through their textbooks.  The exam, a culmination of months of study, loomed large, its weight a palpable presence.  A deep breath, a silent prayer, and then, the first question.",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|disgust|None|0.1|0",
+  "text": "The aroma of freshly baked cookies and warm cinnamon rolls filled the air, drawing in eager customers.  Tables overflowed with an array of treats, from chocolate chip cookies to decadent cupcakes, all priced affordably.  Every penny raised from the bake sale would go towards funding a new playground for the local",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.1|12",
+  "text": "The moving truck rumbled down the street, its engine a low growl that echoed through the quiet neighborhood.  Boxes, stacked precariously high, were strapped down with duct tape and bungee cords, a testament to the chaotic nature of the move.  A wave of relief washed over me as",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.1|13",
+  "text": "The aroma of grilling burgers and sizzling hot dogs filled the air, drawing neighbors from all corners of the street.  Kids chased each other through the yard, their laughter echoing off the picnic tables, while adults chatted and sipped lemonade.  As the sun dipped below the horizon, a bonfire crackled",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.1|29",
+  "text": "The group project was a daunting task, requiring each member to contribute their unique skills and perspectives.  Despite initial disagreements, the team's collaboration blossomed as they worked together, sharing ideas and supporting each other's strengths.  Ultimately, their collective effort resulted in a successful project that exceeded expectations,",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.1|13",
+  "text": "The aroma of grilling burgers and sizzling corn filled the air as families gathered in the park for the annual neighborhood barbecue. Laughter and chatter echoed through the warm summer evening, while children chased each other around the bouncy house.  The community spirit was palpable, with everyone sharing stories and enjoying the simple pleasures of",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.1|19",
+  "text": "The airport security line stretched on forever, a sea of anxious faces and shuffling feet.  The air buzzed with a nervous energy, a mix of anticipation and dread.  Finally, after what felt like an eternity, the TSA agent called out, \"Next!\" and a wave of relief washed over",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|love|None|0.1|21",
+  "text": "The sun had been blazing all day, turning the asphalt into a shimmering mirage.  Suddenly, a dark cloud rolled in, unleashing a torrent of rain that soaked the city in minutes.  The streets, once choked with traffic, transformed into a symphony of rushing water and the rhythmic patter of ra",
+  "stratum": "probe_other",
+  "granite": "surprise",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|love|None|0.1|32",
+  "text": "The phone buzzed with an insistent chime, pulling me from a restless sleep.  A voice, thick with emotion, whispered through the receiver, sharing a secret that had me clinging to the phone's warmth.  The silence that followed, punctuated only by the gentle hum of the city, was",
+  "stratum": "probe_other",
+  "granite": "surprise",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|joy|None|0.15|8",
+  "text": "The office buzzed with a friendly energy, a stark contrast to the quiet anxiety that had filled me all morning.  My new desk, nestled near a window with a view of the city, felt surprisingly welcoming, and the friendly faces of my colleagues made me feel less like a newbie and more like",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.15|9",
+  "text": "The air buzzed with the energy of a thousand conversations, as vendors hawked their wares from colorful booths.  A kaleidoscope of treasures shimmered under the afternoon sun, from vintage clothing to hand-carved wooden toys.  The scent of freshly brewed coffee mingled with the earthy aroma of old books",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.15|21",
+  "text": "The sun had been blazing all day, turning the asphalt shimmeringly hot, when a sudden, heavy cloud rolled in.  Within minutes, the sky erupted in a torrent of rain, drenching the city in a refreshing, unexpected downpour.  People rushed out of shops and cafes, smiles",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.15|20",
+  "text": "The office was abuzz with activity as boxes were unpacked and furniture was rearranged.  A sense of excitement and anticipation hung in the air, as employees navigated the new space and began to settle in.  The relocation offered a fresh start, a chance to build a new team dynamic and create a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.15|25",
+  "text": "The train car was packed, a sea of faces pressed against the windows.  The air was thick with the smell of sweat and stale coffee, a symphony of coughs and rustling clothes.  Each seat seemed to be occupied, a testament to the daily commute, a blur of hurried bodies and silent sighs",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.15|39",
+  "text": "The dentist's office was surprisingly calming, with soft music playing and a friendly receptionist.  My heart pounded a little as the hygienist began cleaning my teeth, but the process was surprisingly quick and painless.  I left feeling refreshed and relieved, ready to face the week ahead with a healthy smile",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.15|17",
+  "text": "The school play, \"Alice in Wonderland,\" was a whirlwind of colorful costumes and chaotic energy.  The cast, from the nervous Alice to the menacing Queen of Hearts, brought the story to life with their own unique interpretations.  The audience, captivated by the play's whimsical charm, erupted in",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.15|22",
+  "text": "Moving furniture requires careful planning and execution to avoid damage to both the furniture and the surrounding area.  Start by disassembling any detachable parts, then carefully pack and label each piece to ensure proper placement during transport.  Finally, remember to secure all items with straps or blankets to prevent shifting and potential accidents",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.15|23",
+  "text": "1.  The first step in repairing a bicycle is to inspect the frame for any cracks or damage, ensuring a solid foundation for the repair.  \n2.  Replacing a flat tire requires a quick check of the inner tube for punctures, followed by a careful installation of a new tube and a",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.15|24",
+  "text": "The backyard was buzzing with excitement, filled with colorful decorations and the aroma of grilled burgers.  Kids ran around, giggling and playing games, while adults chatted and sipped lemonade.  As the sun began to set, a giant birthday cake was brought out, and everyone sang \"Happy Birthday\" with",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.15|31",
+  "text": "The interview room felt strangely quiet, with only the ticking of the clock and my racing heart as background noise.  I tried to project confidence, but my hands felt clammy as I answered each question, hoping to avoid any awkward silences.  Finally, the interviewer smiled, and I knew that",
+  "stratum": "probe_other",
+  "granite": "fear",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|fear|None|0.15|34",
+  "text": "The tracking number had been flashing red for days, a constant reminder of the package that was supposed to arrive yesterday.  Her heart sank as she reread the confirmation email, the words \"undelivered\" echoing in her ears.  She'd spent hours on the phone with the shipping company,",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|fear|None|0.15|36",
+  "text": "The phone rang, its shrill tone jarring me from my work.  A familiar voice, thick with years of laughter and shared secrets, filled the room, and a wave of warmth washed over me.  We talked for hours, catching up on lives lived and dreams yet to be, the comforting silence",
+  "stratum": "probe_other",
+  "granite": "love",
+  "qwen": "love"
+ },
+ {
+  "gid": "probe|anger|None|0.15|17",
+  "text": "The school play, \"Alice in Wonderland,\" was a whirlwind of costumes and chaos, with students portraying characters with both charm and grit.  The stage was alive with energy, from the whimsical set to the actors' vibrant performances, leaving the audience spellbound.  The final bow was met with thunder",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.15|30",
+  "text": "The crisp mountain air filled my lungs as we began our hike, the sun painting the peaks with golden hues.  Each step brought a new vista, from cascading waterfalls to dense forests, a symphony of nature unfolding before us.  Exhausted but exhilarated, we reached the summit, rewarded with",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.15|3",
+  "text": "The community garden buzzed with activity, as residents of all ages tended to their plots, laughter echoing through the air.  Vibrant rows of tomatoes, zucchini, and sunflowers stretched towards the sun, a testament to the shared passion and hard work.  From the garden's bounty, fresh produce",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.15|4",
+  "text": "The air vibrated with anticipation as the crowd surged forward, a sea of faces illuminated by the stage lights.  A cacophony of cheers and screams erupted as the first notes of the opening song filled the stadium, sending a wave of energy through the audience.  The energy was palpable, a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.15|16",
+  "text": "The library was hushed, a sanctuary of silence broken only by the rustle of turning pages.  Sunlight streamed through the high windows, illuminating dust motes dancing in the air.  A faint, sweet scent of old paper and leather hung in the air, a comforting aroma that calmed the soul.",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.15|19",
+  "text": "The airport security line stretched out for what felt like forever, with people shuffling impatiently in their shoes.  A young boy, clutching a stuffed dinosaur, stared wide-eyed at the metal detectors, while a weary traveler muttered about the never-ending wait.  Finally, after what felt like an eternity",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|surprise|None|0.15|28",
+  "text": "The garden burst into life, a kaleidoscope of color and fragrance.  Delicate blossoms, like tiny jewels, adorned the branches of the apple trees, while vibrant tulips and daffodils danced in the sunshine.  A gentle breeze rustled through the leaves, carrying the sweet scent of blooming flowers and",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.15|3",
+  "text": "The community garden buzzed with activity, filled with the vibrant colors of blooming flowers and the laughter of children.  Neighbors gathered, sharing tips and stories while tending to their plots, a testament to the power of shared purpose and green spaces.  The garden served as a source of pride and nourishment,",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.15|7",
+  "text": "The aroma of barbecued ribs filled the air as family members gathered for the annual reunion. Laughter and chatter filled the backyard, as cousins and aunts and uncles reminisced about childhood memories.  Despite the years that had passed, the warm embrace of family bonds remained strong, creating a sense of belonging",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.15|8",
+  "text": "The fluorescent lights buzzed overhead, making my stomach churn with a mix of excitement and apprehension.  I navigated the labyrinthine office, trying to decipher the layout and the unspoken rules, while a wave of nervous energy washed over me.  Despite the initial jitters, a spark of hope ignited",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|disgust|None|0.15|29",
+  "text": "The group project was a daunting task, requiring each member to contribute their unique skills and perspectives.  Despite initial disagreements, the team's collaboration blossomed as they worked together, sharing ideas and supporting each other's strengths.  Ultimately, their collective effort resulted in a successful project that showcased their teamwork",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.15|16",
+  "text": "The library was a sanctuary of hushed whispers and the gentle rustle of turning pages.  Sunlight streamed through the arched windows, illuminating dust motes dancing in the air, creating a soft, golden glow.  A lone, worn armchair sat nestled in a corner, inviting weary souls to find solace in",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.15|18",
+  "text": "The car ride to the vet was a blur of anxious whimpers and worried glances, but the moment we walked in, the friendly staff calmed my nerves.  The vet's gentle touch and reassuring words eased my pet's fears, and we left with a prescription and a renewed sense of",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.15|19",
+  "text": "The airport security line stretched on forever, a sea of anxious faces and shuffling feet.  The air buzzed with a nervous energy, a mix of anticipation and dread.  Each step through the metal detector felt like a tiny victory, a reminder that the world was still safe, even in the face",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|love|None|0.15|38",
+  "text": "The software deployment process involved carefully configuring the new server, ensuring all necessary dependencies were met.  A rigorous testing phase confirmed the application's functionality and stability before releasing it to the production environment.  With a successful deployment, users could now access the enhanced features and functionalities of the software.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|joy|None|0.2|4",
+  "text": "The air vibrated with a collective energy, a symphony of cheers and shouts that pulsed through the stadium.  Lights flashed, illuminating faces painted with joy and excitement, as the band took the stage, their music a wave of pure, unadulterated happiness.  For a moment, the world",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|joy|None|0.2|20",
+  "text": "The office relocation was a whirlwind, with boxes stacked high and teams buzzing with excitement.  The new space offered a modern, collaborative environment, complete with a rooftop terrace and a state-of-the-art breakroom.  This move marked a new chapter for the company, signifying growth and a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.2|2",
+  "text": "The crackling campfire cast dancing shadows as we gathered around, sharing stories and laughter under the starlit sky.  We pitched our tent, a cozy haven amidst the towering pines, and dreamed of adventures yet to come.  The crisp mountain air filled our lungs, a symphony of rustling leaves and distant birds",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.2|4",
+  "text": "The air vibrated with anticipation, a sea of faces illuminated by the stage lights.  A wave of energy surged through the crowd as the first notes of the anthem filled the stadium, a collective roar erupting in response.  Each heart beat in unison, a symphony of emotions echoing through the night",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|sadness|None|0.2|25",
+  "text": "The train car was packed, a sea of faces pressed against the windows.  Each seat was occupied, some with families huddled together, others with individuals lost in their own thoughts.  The air was thick with the smell of sweat and stale coffee, a symphony of sighs and muffled conversations.",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|sadness|None|0.2|34",
+  "text": "The package, meant to arrive a week ago, still hasn't shown up.  A note on the porch simply said \"undeliverable,\" leaving a void of hope and unanswered questions.  She hoped it wasn't lost forever, a silent echo of dreams and promises.",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "sadness"
+ },
+ {
+  "gid": "probe|fear|None|0.2|9",
+  "text": "The air buzzed with the energy of a thousand conversations, each stall overflowing with treasures and trinkets.  A worn leather jacket, a vintage record player, and a hand-painted ceramic cat all sat on display, each whispering stories of their past owners.  The smell of old paper, sweat",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|fear|None|0.2|24",
+  "text": "The backyard was buzzing with excitement, filled with colorful decorations and the aroma of grilled burgers.  Kids ran around, giggling and playing games, while adults chatted and sipped lemonade.  As the sun began to set, a giant cake was brought out, and everyone sang \"Happy Birthday\" with a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.2|27",
+  "text": "The aroma of roasted chicken filled the kitchen, a comforting scent that always signaled a family dinner.  Laughter and chatter filled the dining room as grandparents recounted stories, while children eagerly awaited the moment to dig into their plates.  A sense of warmth and togetherness enveloped the family, making the evening a",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|fear|None|0.2|38",
+  "text": "The software deployment process involved a rigorous testing phase to ensure functionality and stability.  A dedicated team meticulously executed the deployment, meticulously monitoring the system's performance throughout the process.  Successful deployment marked a crucial step in the software's lifecycle, paving the way for user access and real-world application",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|anger|None|0.2|1",
+  "text": "The bus rumbled along, its engine a steady drone against the backdrop of city sounds.  I watched the world blur past, a kaleidoscope of colors and shadows, as the sun dipped below the horizon.  Finally, the familiar stop sign signaled my return, a sense of relief washing over me",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.2|3",
+  "text": "The community garden buzzes with activity, as residents tend to their plots, sharing tips and laughter.  Sunlight dapples through the leaves, illuminating rows of vibrant vegetables and herbs, a testament to the community's dedication.  From the first harvest to the last, the garden fosters a sense of",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.2|4",
+  "text": "The crowd surged forward, a sea of faces illuminated by the stage lights.  Cheers erupted with every song, a collective roar that shook the venue.  The energy was palpable, a tangible force that fueled the music and united everyone in a single, vibrant pulse.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.2|10",
+  "text": "The package was supposed to arrive yesterday, but it's still sitting in transit, causing frustration.  I'm expecting a refund for the delay, and I'll be contacting customer service to find out what happened.  Hopefully, this will be resolved quickly, as I need this item for",
+  "stratum": "probe_other",
+  "granite": "unparsed",
+  "qwen": "anger"
+ },
+ {
+  "gid": "probe|anger|None|0.2|27",
+  "text": "The aroma of roasted chicken and garlic filled the air, drawing us all to the table. Laughter and chatter filled the room as we gathered, sharing stories and catching up with each other.  A sense of warmth and togetherness enveloped us, making this a cherished family tradition.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|anger|None|0.2|29",
+  "text": "Our group project was a challenging but rewarding experience, requiring us to collaborate effectively and share responsibilities.  We learned valuable lessons about communication, compromise, and teamwork, ultimately producing a successful outcome that exceeded our expectations.  This experience solidified our understanding of the importance of working together towards a common goal.",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.2|0",
+  "text": "The aroma of freshly baked cookies filled the air as students eagerly lined up for the bake sale.  Tables overflowed with colorful treats, from chocolate chip cookies to lemon bars, all priced affordably.  With every purchase, the school's fundraising goal seemed closer, a testament to the community'",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.2|5",
+  "text": "\"Hey, did you see the new project proposal?\" my coworker asked, a mischievous glint in his eye.  We both burst into laughter, realizing we'd been caught daydreaming about our vacation plans.  \"Well, I guess we're officially on the clock now,\" I replied",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|surprise|None|0.2|15",
+  "text": "The parking ticket, a stark white rectangle, was a shock to my eyes.  It detailed a violation, a hefty fine, and a mandatory visit to the local DMV.  I stared at it, feeling a mixture of disbelief and a growing sense of dread.",
+  "stratum": "probe_other",
+  "granite": "sadness",
+  "qwen": "fear"
+ },
+ {
+  "gid": "probe|surprise|None|0.2|19",
+  "text": "The airport security line stretched out for what seemed like forever, with people shuffling impatiently.  A young boy, clutching a toy airplane, stared wide-eyed at the metal detectors, while a weary traveler sighed and pulled out his travel documents.  The air buzzed with a mixture of anticipation and anxiety",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.2|2",
+  "text": "The crackling campfire provided a warm and inviting glow, casting long shadows across the campsite.  We roasted marshmallows over the flames, the sweet scent filling the air with a nostalgic charm.  As the stars emerged, we felt a sense of peace and tranquility, grateful for the escape from the city's",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|disgust|None|0.2|14",
+  "text": "The fluorescent lights hummed a monotonous tune, casting a sickly yellow glow over the empty factory floor.  A lone figure, hunched over a keyboard, battled the encroaching darkness, trying to decipher a cryptic error message.  The only solace was the rhythmic click of the mouse, a desperate attempt",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|disgust|None|0.2|23",
+  "text": "1.  The first step in repairing a bicycle is to clean the frame and remove any dirt or grime.  \n2.  Replacing a flat tire requires a pump, a patch kit, and a bit of dexterity, but it can be a satisfying fix.\n3.  If a chain",
+  "stratum": "probe_other",
+  "granite": "neutral",
+  "qwen": "neutral"
+ },
+ {
+  "gid": "probe|love|None|0.2|0",
+  "text": "The aroma of freshly baked cookies and warm cinnamon rolls filled the air, drawing in eager customers.  Tables overflowed with homemade treats, from classic chocolate chip cookies to decadent red velvet cake.  Every penny raised from the bake sale went directly to the local children's hospital, bringing a smile to",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.2|8",
+  "text": "The office buzzed with a nervous energy, a symphony of keyboards and coffee brewing.  A wave of friendly faces greeted me, easing the butterflies in my stomach as I navigated the unfamiliar layout.  Even though the workload was daunting, a spark of excitement ignited within me, promising a future filled",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.2|15",
+  "text": "The crumpled ticket, a stark reminder of the day's misadventure, sat on the dashboard.  It detailed the infraction, a simple violation of the parking time limit, and the hefty fine that awaited.  Despite the sting of the penalty, a small chuckle escaped as she remembered the playful banter",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.2|28",
+  "text": "The garden bustled with life, a symphony of birdsong and buzzing bees.  Tiny green shoots peeked from the earth, promising a bountiful summer, while vibrant wildflowers painted the landscape with splashes of color.  A gentle breeze carried the sweet scent of blooming jasmine, a reminder of spring'",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ },
+ {
+  "gid": "probe|love|None|0.2|30",
+  "text": "The crisp mountain air filled our lungs as we started our hike, the trail winding through ancient forests and past sparkling streams.  We paused to admire the breathtaking views, the sun painting the peaks in hues of gold and crimson.  As we reached the summit, a sense of accomplishment washed over us,",
+  "stratum": "probe_other",
+  "granite": "joy",
+  "qwen": "joy"
+ }
+]

@@ -1,0 +1,111 @@
+{
+ "model": "mlx-community/gemma-2-2b-it-4bit",
+ "layer": 14,
+ "tau": 1.7406904935836793,
+ "tau_F": 1.8744483709335327,
+ "tau_h": 4.42291259765625,
+ "oof_macro_f1_at_tau_F": 0.5764915182905168,
+ "n_oof": 3338,
+ "n_human_val": 160,
+ "probe": {
+  "original": {
+   "tau": 1.7406904935836793,
+   "f1": 0.5681823450041568,
+   "diff_vs_original": null,
+   "reserve_neutral_recall": 0.29078579976067015,
+   "frozen_neutral_recall": 0.271523178807947,
+   "share_emotional_to_neutral": 0.0
+  },
+  "tau_F": {
+   "tau": 1.8744483709335327,
+   "f1": 0.5759873055347107,
+   "diff_vs_original": [
+    0.007880979823746326,
+    -0.0009584173195591849,
+    0.016410333323219298
+   ],
+   "reserve_neutral_recall": 0.34623055444754686,
+   "frozen_neutral_recall": 0.33774834437086093,
+   "share_emotional_to_neutral": 0.02926829268292683
+  },
+  "tau_h": {
+   "tau": 4.42291259765625,
+   "f1": 0.4058333469524562,
+   "diff_vs_original": [
+    -0.16270638243305524,
+    -0.2021201963645873,
+    -0.12317617915441081
+   ],
+   "reserve_neutral_recall": 0.9006781013163143,
+   "frozen_neutral_recall": 0.9337748344370861,
+   "share_emotional_to_neutral": 0.6422764227642277
+  }
+ },
+ "baselines": {
+  "hidden": {
+   "f1": 0.6336391362827494,
+   "reserve_neutral_recall": 0.4902273633825289,
+   "frozen_neutral_recall": 0.4768211920529801
+  },
+  "tfidf": {
+   "f1": 0.6741992700102639,
+   "reserve_neutral_recall": 0.4890307140007978,
+   "frozen_neutral_recall": 0.47019867549668876
+  },
+  "encoder": {
+   "f1": 0.5627714601750381,
+   "reserve_neutral_recall": 0.42481053051455925,
+   "frozen_neutral_recall": 0.33112582781456956
+  }
+ },
+ "auroc": {
+  "probe_maxz": {
+   "frozen_neutral_vs_emotional": [
+    0.7275060313920743,
+    0.6872991927529131,
+    0.7686752771895747
+   ],
+   "reserve_neutral_vs_frozen_emotional": [
+    0.7024627125326299,
+    0.6816661905270861,
+    0.7260859141916032
+   ]
+  },
+  "hidden": {
+   "frozen_neutral_vs_emotional": [
+    0.835609723276848,
+    0.8010552613749822,
+    0.866389120648834
+   ],
+   "reserve_neutral_vs_frozen_emotional": [
+    0.8243362706338073,
+    0.8067825252235598,
+    0.8411277236480628
+   ]
+  },
+  "tfidf": {
+   "frozen_neutral_vs_emotional": [
+    0.8005411432251368,
+    0.7616633543615697,
+    0.8345083312380933
+   ],
+   "reserve_neutral_vs_frozen_emotional": [
+    0.8163623711373031,
+    0.7971408964440696,
+    0.8342542195660109
+   ]
+  },
+  "encoder": {
+   "frozen_neutral_vs_emotional": [
+    0.7378483068849182,
+    0.6868319918365599,
+    0.7785954053825221
+   ],
+   "reserve_neutral_vs_frozen_emotional": [
+    0.7792184785358616,
+    0.7618885659792085,
+    0.7992780087002819
+   ]
+  }
+ }
+}

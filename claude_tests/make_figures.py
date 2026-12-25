@@ -38,7 +38,7 @@ def fig1():
 
 
 def fig2():
-    fig, axs = plt.subplots(1, 3, figsize=(10, 3.4), sharey=True)
+    fig, axs = plt.subplots(1, 3, figsize=(10, 3.8), sharey=True)
     for ax, (mn, slug) in zip(axs, MODELS.items()):
         cur = json.loads((R / slug / "frozen_eval.json").read_text())["curve"]
         for key, col in (("probe", C["a"]), ("native_lr", C["b"]), ("tfidf", C["c"])):
@@ -51,7 +51,7 @@ def fig2():
                             label=f"{ {'probe': 'probe', 'native_lr': 'native LR', 'tfidf': 'TF-IDF'}[key] }, {'LLM + human' if llm else 'human only'}")
         ax.set_title(mn); ax.set_xlabel("human rows per class"); ax.grid(color="#e5e5e5", lw=0.6)
     axs[0].set_ylabel("frozen GoEmotions macro-F1"); h, l = axs[0].get_legend_handles_labels()
-    fig.legend(h, l, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, -0.06)); fig.tight_layout(rect=(0, 0.16, 1, 1))
+    fig.legend(h, l, loc="lower center", ncol=3, frameon=False, bbox_to_anchor=(0.5, 0.0)); fig.tight_layout(rect=(0, 0.17, 1, 1))
     fig.savefig(OUT / "fig2_learning_curve.svg"); fig.savefig(OUT / "fig2_learning_curve.pdf"); plt.close(fig)
 
 
